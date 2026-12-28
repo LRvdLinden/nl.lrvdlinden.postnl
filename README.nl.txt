@@ -1,9 +1,3 @@
-PostNL brengt verwachte post en pakketten naar Homey.
+Weet precies wanneer de bel gaat. Je PostNL-pakketten en verwachte post verschijnen in Homey met afzender, actuele status en bezorgvenster, zodat je je dag kunt plannen rond de bezorging in plaats van bij de deur te wachten.
 
-- Mijn Post met actuele post en 21 dagen lokale historie.
-- Mijn Pakketten met pakketlijst en detailpopup.
-- Pakketdetails-widget met PostNL-busje, bezorgvenster en live voortgang.
-- Device-capabilities en Flow-kaarten voor post, pakketten en bezorgvensters.
-
-Installatie en koppelen:
-https://community.homey.app/t/app-pro-postnl-for-homey/159674
+Flows reageren zodra een pakket wordt aangemeld, een bezorgvenster bekend wordt, de status verandert of een pakket is bezorgd, en kunnen de bijpassende bezorgafbeelding met je melding meesturen. Dashboard-widgets tonen je post, je recente pakketten, de bezorging die onderweg is en de volledige reis van je pakket, en elk PostNL-account krijgt een eigen apparaat.

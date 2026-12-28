@@ -1,14 +1,65 @@
 {
   "errors": {
-    "not_authenticated": "PostNL is niet gekoppeld."
+    "not_authenticated": "PostNL is niet verbonden.",
+    "enter_credentials": "Vul je PostNL e-mailadres en wachtwoord in.",
+    "login_rejected": "PostNL heeft de inloggegevens niet geaccepteerd.",
+    "login_changed": "De PostNL-inlogpagina reageerde onverwacht. Probeer het later opnieuw.",
+    "login_failed": "Aanmelden bij PostNL is mislukt.",
+    "login_expired": "Je PostNL-aanmelding is verlopen. Gebruik Repareren bij het Mijn PostNL-apparaat om opnieuw in te loggen.",
+    "too_many_redirects": "De PostNL-login bleef doorverwijzen. Probeer het opnieuw.",
+    "invalid_response": "PostNL gaf geen geldig antwoord terug.",
+    "image_too_large": "De postscan is te groot.",
+    "mail_unavailable": "Mijn Post is tijdelijk niet beschikbaar."
   },
   "device": {
     "name": "Mijn PostNL"
   },
   "pair": {
-    "title": "Mijn PostNL toevoegen",
-    "subtitle": "Koppel ieder apparaat aan één PostNL-account.",
+    "title": "PostNL-account koppelen",
+    "subtitle": "Log rechtstreeks in met dezelfde gegevens als op jouw.postnl.nl.",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "connect": "Koppelen",
+    "hint": "Je wachtwoord wordt alleen gebruikt om bij PostNL in te loggen. Homey bewaart daarna de verkregen tokens, niet je wachtwoord.",
+    "missing": "Vul je e-mailadres en wachtwoord in.",
     "language_marker": "nl"
+  },
+  "repair": {
+    "title": "PostNL opnieuw koppelen",
+    "subtitle": "Log opnieuw in met dezelfde gegevens als op jouw.postnl.nl.",
+    "connect": "Opnieuw koppelen"
+  },
+  "settings": {
+    "heading": "Accounts worden per apparaat beheerd.",
+    "add": "Voeg een nieuw PostNL-account toe via Apparaat toevoegen → PostNL.",
+    "repair": "Is een account verlopen, gebruik dan Repareren bij het betreffende Mijn PostNL-apparaat."
+  },
+  "more_apps": {
+    "section": "Ontdekken",
+    "title": "Meer apps van de ontwikkelaar",
+    "subtitle": "Apps voor iPhone, iPad, Apple TV en Homey",
+    "action": "Bekijk",
+    "a11y": "Open lrvdlinden.app voor meer apps van de ontwikkelaar"
+  },
+  "status": {
+    "connected": "Verbonden",
+    "not_connected": "Niet verbonden"
+  },
+  "camera": {
+    "my_delivery": "Mijn Bezorging",
+    "latest_mail": "Laatste poststuk"
+  },
+  "shipment": {
+    "parcel": "Pakket"
+  },
+  "headline": {
+    "today": "Vandaag tussen __from__ en __to__",
+    "tomorrow": "Morgen tussen __from__ en __to__",
+    "date": "__date__ tussen __from__ en __to__",
+    "on_the_way": "Pakket onderweg"
+  },
+  "image": {
+    "no_parcel": "Er is geen pakket onderweg"
   },
   "package_status": {
     "delivered": "Bezorgd",
@@ -26,5 +77,59 @@
     "customs": "Douaneafhandeling",
     "exception": "Probleem met bezorging",
     "unknown": "Status onbekend"
+  },
+  "global_tokens": {
+    "mail_expected": "Post verwacht",
+    "mail_count": "Poststukken",
+    "mail_id": "Laatste poststuk-ID",
+    "mail_title": "Laatste poststuk",
+    "mail_sender": "Afzender laatste poststuk",
+    "mail_date": "Bezorgdatum laatste poststuk",
+    "mail_unread": "Laatste poststuk ongelezen",
+    "package_count": "Pakketten onderweg",
+    "package_id": "Huidig pakket-ID",
+    "package_sender": "Afzender pakket",
+    "package_receiver": "Ontvanger pakket",
+    "package_title": "Pakket",
+    "package_barcode": "Barcode pakket",
+    "package_status": "Pakketstatus",
+    "package_status_raw": "Officiële PostNL-status",
+    "package_status_code": "Officiële PostNL-statuscode",
+    "package_status_event": "Laatste PostNL-statusgebeurtenis",
+    "package_status_event_time": "Tijdstip laatste PostNL-status",
+    "package_delivery_date": "Bezorgdatum pakket",
+    "package_delivery_window": "Bezorgvenster pakket",
+    "package_delivery_window_from": "Bezorgvenster pakket vanaf",
+    "package_delivery_window_to": "Bezorgvenster pakket tot",
+    "package_delivery_window_type": "Type bezorgvenster pakket",
+    "package_details_url": "Tracking-URL pakket",
+    "package_shipment_type": "Zendingstype pakket",
+    "package_delivery_address_type": "Type bezorgadres pakket",
+    "package_direction": "Richting pakket",
+    "package_created_at": "Pakket aangemaakt op",
+    "package_delivered": "Pakket bezorgd",
+    "package_shared_from": "Pakket gedeeld via",
+    "package_source_account_id": "Bronaccount-ID pakket",
+    "package_tracking": "Trackingnummer pakket",
+    "package_weight": "Gewicht pakket",
+    "package_weight_kg": "Gewicht pakket (kg)",
+    "package_dimensions": "Afmetingen pakket",
+    "package_dimension_length": "Lengte pakket (cm)",
+    "package_dimension_width": "Breedte pakket (cm)",
+    "package_dimension_height": "Hoogte pakket (cm)",
+    "package_status_history": "Volledige statusgeschiedenis pakket",
+    "package_observation_code": "PostNL-observatiecode",
+    "package_canonical_status": "Canonieke pakketstatus",
+    "package_pickup": "Bezorging bij PostNL-punt",
+    "package_pickup_point": "PostNL-punt",
+    "next_delivery": "Volgende bezorging",
+    "connection_status": "PostNL-verbindingsstatus",
+    "last_update": "Laatste PostNL-update",
+    "old_status": "Vorige pakketstatus",
+    "last_error": "Laatste PostNL-fout",
+    "last_trigger": "Laatste PostNL-trigger",
+    "last_trigger_time": "Tijdstip laatste PostNL-trigger",
+    "package_image": "Pakketafbeelding",
+    "mail_image": "Scan laatste poststuk"
   }
 }

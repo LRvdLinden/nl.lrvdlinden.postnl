@@ -1,0 +1,3 @@
+Sappi esattamente quando suonerà il campanello. I tuoi pacchi PostNL e la posta in arrivo compaiono in Homey con mittente, stato attuale e fascia di consegna, così puoi organizzare la giornata in base alla consegna invece di aspettare alla porta.
+
+I Flow reagiscono quando un pacco viene annunciato, quando è nota una fascia di consegna, quando cambia lo stato o quando un pacco viene consegnato, e possono allegare alla notifica l’immagine della consegna corrispondente. I widget della dashboard mostrano la posta, i pacchi recenti, la consegna in arrivo e l’intero percorso del pacco, e ogni account PostNL ha il proprio dispositivo.

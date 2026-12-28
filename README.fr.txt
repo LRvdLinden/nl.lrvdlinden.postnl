@@ -1,0 +1,3 @@
+Sachez exactement quand on va sonner à la porte. Vos colis PostNL et le courrier attendu apparaissent dans Homey avec l’expéditeur, le statut actuel et le créneau de livraison, pour organiser votre journée autour de la livraison au lieu d’attendre derrière la porte.
+
+Les Flows réagissent dès qu’un colis est annoncé, qu’un créneau de livraison est connu, que le statut change ou qu’un colis est livré, et peuvent joindre l’image de livraison correspondante à votre notification. Les widgets du tableau de bord affichent votre courrier, vos colis récents, la livraison en cours et tout le parcours du colis, et chaque compte PostNL dispose de son propre appareil.

@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL non è connesso.",
+    "enter_credentials": "Inserisci l’indirizzo e-mail e la password di PostNL.",
+    "login_rejected": "PostNL non ha accettato queste credenziali.",
+    "login_changed": "La pagina di accesso PostNL ha risposto in modo imprevisto. Riprova più tardi.",
+    "login_failed": "Accesso a PostNL non riuscito.",
+    "login_expired": "L’accesso a PostNL è scaduto. Usa “Ripara” sul dispositivo Il mio PostNL per accedere di nuovo.",
+    "too_many_redirects": "L’accesso a PostNL è bloccato in un ciclo di reindirizzamenti. Riprova.",
+    "invalid_response": "PostNL ha restituito una risposta non valida.",
+    "image_too_large": "La scansione della posta è troppo grande.",
+    "mail_unavailable": "La mia posta è temporaneamente non disponibile."
+  },
+  "device": {
+    "name": "Il mio PostNL"
+  },
+  "pair": {
+    "title": "Collega l’account PostNL",
+    "subtitle": "Accedi direttamente con gli stessi dati che usi su jouw.postnl.nl.",
+    "email": "Indirizzo e-mail",
+    "password": "Password",
+    "connect": "Collega",
+    "hint": "La password viene usata solo per accedere a PostNL. Homey conserva poi i token ottenuti, non la password.",
+    "missing": "Inserisci indirizzo e-mail e password.",
+    "language_marker": "it"
+  },
+  "repair": {
+    "title": "Ricollega PostNL",
+    "subtitle": "Accedi di nuovo con gli stessi dati che usi su jouw.postnl.nl.",
+    "connect": "Ricollega"
+  },
+  "settings": {
+    "heading": "Gli account sono gestiti per dispositivo.",
+    "add": "Aggiungi un altro account PostNL tramite Aggiungi dispositivo → PostNL.",
+    "repair": "Se un account scade, usa “Ripara” sul dispositivo Il mio PostNL interessato."
+  },
+  "more_apps": {
+    "section": "Scopri",
+    "title": "Altre app dello sviluppatore",
+    "subtitle": "App per iPhone, iPad, Apple TV e Homey",
+    "action": "Vedi",
+    "a11y": "Apri lrvdlinden.app per vedere altre app dello sviluppatore"
+  },
+  "status": {
+    "connected": "Connesso",
+    "not_connected": "Non connesso"
+  },
+  "camera": {
+    "my_delivery": "La mia consegna",
+    "latest_mail": "Ultimo invio postale"
+  },
+  "shipment": {
+    "parcel": "Pacco"
+  },
+  "headline": {
+    "today": "Oggi tra le __from__ e le __to__",
+    "tomorrow": "Domani tra le __from__ e le __to__",
+    "date": "__date__ tra le __from__ e le __to__",
+    "on_the_way": "Pacco in arrivo"
+  },
+  "image": {
+    "no_parcel": "Al momento non ci sono pacchi in arrivo"
+  },
+  "package_status": {
+    "delivered": "Consegnato",
+    "transit": "In transito",
+    "out": "In consegna",
+    "announced": "Annunciato",
+    "accepted": "Preso in carico dal corriere",
+    "picked": "Ritirato",
+    "ready": "Pronto per il ritiro",
+    "attempt": "Tentativo di consegna effettuato",
+    "delayed": "In ritardo",
+    "cancelled": "Annullato",
+    "returned": "Restituito",
+    "returning": "In restituzione",
+    "customs": "Sdoganamento",
+    "exception": "Problema di consegna",
+    "unknown": "Stato sconosciuto"
+  },
+  "global_tokens": {
+    "mail_expected": "Posta in arrivo",
+    "mail_count": "Invii postali",
+    "mail_id": "ID dell’ultimo invio postale",
+    "mail_title": "Ultimo invio postale",
+    "mail_sender": "Mittente dell’ultimo invio",
+    "mail_date": "Data di consegna dell’ultimo invio",
+    "mail_unread": "Ultimo invio non letto",
+    "package_count": "Pacchi in arrivo",
+    "package_id": "ID del pacco attuale",
+    "package_sender": "Mittente del pacco",
+    "package_receiver": "Destinatario del pacco",
+    "package_title": "Pacco",
+    "package_barcode": "Codice a barre del pacco",
+    "package_status": "Stato del pacco",
+    "package_status_raw": "Stato ufficiale PostNL",
+    "package_status_code": "Codice di stato ufficiale PostNL",
+    "package_status_event": "Ultimo evento di stato PostNL",
+    "package_status_event_time": "Ora dell’ultimo stato PostNL",
+    "package_delivery_date": "Data di consegna del pacco",
+    "package_delivery_window": "Fascia di consegna del pacco",
+    "package_delivery_window_from": "Inizio fascia di consegna del pacco",
+    "package_delivery_window_to": "Fine fascia di consegna del pacco",
+    "package_delivery_window_type": "Tipo di fascia di consegna del pacco",
+    "package_details_url": "URL di tracciamento del pacco",
+    "package_shipment_type": "Tipo di spedizione del pacco",
+    "package_delivery_address_type": "Tipo di indirizzo di consegna del pacco",
+    "package_direction": "Direzione del pacco",
+    "package_created_at": "Pacco creato il",
+    "package_delivered": "Pacco consegnato",
+    "package_shared_from": "Pacco condiviso da",
+    "package_source_account_id": "ID dell’account di origine del pacco",
+    "package_tracking": "Numero di tracciamento del pacco",
+    "package_weight": "Peso del pacco",
+    "package_weight_kg": "Peso del pacco (kg)",
+    "package_dimensions": "Dimensioni del pacco",
+    "package_dimension_length": "Lunghezza del pacco (cm)",
+    "package_dimension_width": "Larghezza del pacco (cm)",
+    "package_dimension_height": "Altezza del pacco (cm)",
+    "package_status_history": "Cronologia completa degli stati del pacco",
+    "package_observation_code": "Codice di osservazione PostNL",
+    "package_canonical_status": "Stato standard del pacco",
+    "package_pickup": "Consegna al punto PostNL",
+    "package_pickup_point": "Punto PostNL",
+    "next_delivery": "Prossima consegna",
+    "connection_status": "Stato della connessione PostNL",
+    "last_update": "Ultimo aggiornamento PostNL",
+    "old_status": "Stato precedente del pacco",
+    "last_error": "Ultimo errore PostNL",
+    "last_trigger": "Ultimo trigger PostNL",
+    "last_trigger_time": "Ora dell’ultimo trigger PostNL",
+    "package_image": "Immagine del pacco",
+    "mail_image": "Scansione dell’ultimo invio"
+  }
+}

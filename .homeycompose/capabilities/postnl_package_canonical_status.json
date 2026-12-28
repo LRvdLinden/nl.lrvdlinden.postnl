@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Canonical status",
-    "nl": "Canonieke status"
+    "nl": "Canonieke status",
+    "de": "Standardstatus",
+    "fr": "Statut standard",
+    "it": "Stato standard",
+    "sv": "Standardstatus",
+    "no": "Standardstatus",
+    "es": "Estado estándar",
+    "da": "Standardstatus",
+    "ru": "Стандартный статус",
+    "pl": "Status standardowy",
+    "ko": "표준 상태",
+    "ar": "الحالة الموحّدة"
   },
   "getable": true,
   "setable": false,

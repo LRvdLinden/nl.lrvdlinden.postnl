@@ -1,7 +1,18 @@
 {
   "name": {
     "en": "My PostNL",
-    "nl": "Mijn PostNL"
+    "nl": "Mijn PostNL",
+    "de": "Mein PostNL",
+    "fr": "Mon PostNL",
+    "it": "Il mio PostNL",
+    "sv": "Mitt PostNL",
+    "no": "Min PostNL",
+    "es": "Mi PostNL",
+    "da": "Min PostNL",
+    "ru": "Мой PostNL",
+    "pl": "Mój PostNL",
+    "ko": "내 PostNL",
+    "ar": "PostNL الخاص بي"
   },
   "class": "sensor",
   "capabilities": [

@@ -2,7 +2,18 @@
   "type": "boolean",
   "title": {
     "en": "Mail expected",
-    "nl": "Post verwacht"
+    "nl": "Post verwacht",
+    "de": "Post erwartet",
+    "fr": "Courrier attendu",
+    "it": "Posta in arrivo",
+    "sv": "Post väntas",
+    "no": "Post forventes",
+    "es": "Correo previsto",
+    "da": "Post forventes",
+    "ru": "Ожидается почта",
+    "pl": "Spodziewana poczta",
+    "ko": "우편물 예정",
+    "ar": "بريد متوقع"
   },
   "getable": true,
   "setable": false,

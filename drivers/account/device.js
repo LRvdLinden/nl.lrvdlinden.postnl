@@ -5,7 +5,8 @@ const fs = require('fs');
 const path = require('path');
 const PostNLApi = require('../../lib/postnl-api');
 const localizePackageStatus = require('../../lib/status-i18n');
-const { renderDeliveryCard, renderNoPackageCard, loadDeliveryVan, hhmm } = require('../../lib/delivery-image');
+const { renderDeliveryCard, renderNoPackageCard, loadDeliveryVan, hhmm, canRenderText } = require('../../lib/delivery-image');
+const { language: appLanguage, intlLocale } = require('../../lib/i18n');
 
 const WIDGET_SYNC_REASONS = new Set(['widget', 'widget-live']);
 const WIDGET_SYNC_MIN_INTERVAL_MS = 3 * 60 * 1000;
@@ -137,7 +138,7 @@ class PostNLDevice extends Homey.Device {
       await this.handleSnapshotChanges(previous, current);
       if (current.mailApiStatus === 'temporarily_unavailable') {
         const previousMailError = String(previous.mailApiError || '');
-        const currentMailError = String(current.mailApiError || 'Mijn PostNL is tijdelijk niet beschikbaar');
+        const currentMailError = String(current.mailApiError || this.homey.__('errors.mail_unavailable'));
         if (previous.mailApiStatus !== 'temporarily_unavailable' || previousMailError !== currentMailError) {
           await this.triggerSyncFailed(currentMailError).catch(this.error);
         }
@@ -196,8 +197,7 @@ class PostNLDevice extends Homey.Device {
   _localizeShipmentType(value) {
     const raw = String(value || '').trim();
     if (!raw) return '';
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
-    if (language === 'nl' && /^parcel$/i.test(raw)) return 'Pakket';
+    if (/^parcel$/i.test(raw)) return this.homey.__('shipment.parcel');
     return raw;
   }
 
@@ -426,7 +426,7 @@ class PostNLDevice extends Homey.Device {
       package_source_account_id: activePackage.sourceAccountId || '', package_tracking: activePackage.barcode || activePackage.id || '',
       package_weight: activePackage.weight || '', package_dimensions: activePackage.dimensions || '',
       next_delivery: dates[0] ? this.api.formatDate(dates[0]) : '',
-      connection_status: connected ? (this.homey.i18n.getLanguage() === 'nl' ? 'Verbonden' : 'Connected') : (this.homey.i18n.getLanguage() === 'nl' ? 'Niet verbonden' : 'Not connected'),
+      connection_status: this.homey.__(connected ? 'status.connected' : 'status.not_connected'),
       last_update: snapshot.updatedAt ? this.api.formatDateTime(snapshot.updatedAt) : '',
       package_image: this._packageCameraImage || null,
       mail_image: this._latestMailImage || null,
@@ -475,7 +475,10 @@ class PostNLDevice extends Homey.Device {
     };
   }
 
-  _deliveryHeadline(parcel = {}, language = 'nl') {
+  // Headline for the delivery card. The PNG font only covers Latin text, so
+  // the card falls back to English for languages it cannot draw (ru/ko/ar or
+  // missing accents); everything else on screen stays in the user's language.
+  _deliveryHeadline(parcel = {}, forImage = false) {
     const fromParts = this._parseLocalOrZonedParts(parcel.deliveryWindowFrom);
     const toParts = this._parseLocalOrZonedParts(parcel.deliveryWindowTo);
     const dateKey = fromParts?.date || this._localDateKey(parcel.deliveryDate);
@@ -483,16 +486,38 @@ class PostNLDevice extends Homey.Device {
     const tomorrow = new Date();
     tomorrow.setDate(tomorrow.getDate() + 1);
     const tomorrowKey = this._localDateKey(tomorrow);
-    if (fromParts?.time && toParts?.time) {
-      if (dateKey === todayKey) return language === 'nl' ? `Vandaag tussen ${fromParts.time} en ${toParts.time}` : `Today between ${fromParts.time} and ${toParts.time}`;
-      if (dateKey === tomorrowKey) return language === 'nl' ? `Morgen tussen ${fromParts.time} en ${toParts.time}` : `Tomorrow between ${fromParts.time} and ${toParts.time}`;
-      const dateText = parcel.deliveryDate ? this.api.formatDate(parcel.deliveryDate) : dateKey;
-      return language === 'nl' ? `${dateText} tussen ${fromParts.time} en ${toParts.time}` : `${dateText} between ${fromParts.time} and ${toParts.time}`;
-    }
-    if (parcel.deliveryWindow) return parcel.deliveryWindow;
-    if (parcel.deliveryDate) return this.api.formatDate(parcel.deliveryDate);
-    return language === 'nl' ? 'Pakket onderweg' : 'Parcel on the way';
+    const english = {
+      today: 'Today between __from__ and __to__', tomorrow: 'Tomorrow between __from__ and __to__',
+      date: '__date__ between __from__ and __to__', on_the_way: 'Parcel on the way',
+    };
+    const fill = (template, values) => template.replace(/__(\w+)__/g, (_, k) => values[k] ?? '');
+    const build = useEnglish => {
+      const t = (key, values = {}) => (useEnglish ? fill(english[key], values) : this.homey.__(`headline.${key}`, values));
+      const formatDate = value => (useEnglish
+        ? new Intl.DateTimeFormat('en-GB', { timeZone: this.homey.clock.getTimezone(), day: 'numeric', month: 'long' }).format(new Date(value))
+        : this.api.formatDate(value));
+      if (fromParts?.time && toParts?.time) {
+        const values = { from: fromParts.time, to: toParts.time };
+        if (dateKey === todayKey) return t('today', values);
+        if (dateKey === tomorrowKey) return t('tomorrow', values);
+        return t('date', { ...values, date: parcel.deliveryDate ? formatDate(parcel.deliveryDate) : dateKey });
+      }
+      if (parcel.deliveryWindow) return parcel.deliveryWindow;
+      if (parcel.deliveryDate) return formatDate(parcel.deliveryDate);
+      return t('on_the_way');
+    };
+    const localized = build(false);
+    if (!forImage) return localized;
+    const drawable = localized.replace(/[\u2018\u2019]/g, "'");
+    return canRenderText(drawable, 'bold36') ? drawable : build(true);
   }
+
+  // Text for the "no parcel on the way" card, with the same font fallback.
+  _noParcelLabel() {
+    const localized = this.homey.__('image.no_parcel').replace(/[\u2018\u2019]/g, "'");
+    return canRenderText(localized, 'bold36') ? localized : 'There is currently no parcel on the way';
+  }
+
 
   _selectActivePackage(snapshot = this.snapshot) {
     return [...((snapshot && snapshot.packages) || [])]
@@ -516,8 +541,7 @@ class PostNLDevice extends Homey.Device {
       stream.end(buffer);
       return stream;
     });
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
-    await this.setCameraImage('latest_package', language === 'nl' ? 'Mijn Bezorging' : 'My Delivery', this._packageCameraImage);
+    await this.setCameraImage('latest_package', this.homey.__('camera.my_delivery'), this._packageCameraImage);
     return this._packageCameraImage;
   }
 
@@ -532,11 +556,11 @@ class PostNLDevice extends Homey.Device {
   async _refreshPackageImageBuffer(force = false, parcel = undefined) {
     const activePackage = parcel === undefined ? (this._activePackageForImage || this._selectActivePackage()) : parcel;
     this._activePackageForImage = activePackage || null;
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
+    const language = appLanguage(this.homey);
     if (!activePackage) {
       const key = `none:${language}`;
       if (!force && this._packageImageKey === key && this._packageImageBuffer?.length) return this._packageImageBuffer;
-      this._packageImageBuffer = renderNoPackageCard({ language, vanPng: loadDeliveryVan() });
+      this._packageImageBuffer = renderNoPackageCard({ label: this._noParcelLabel(), vanPng: loadDeliveryVan() });
       this._packageImageKey = key;
       return this._packageImageBuffer;
     }
@@ -581,7 +605,7 @@ class PostNLDevice extends Homey.Device {
     const status = String(activePackage.statusRaw || activePackage.latestStatusEvent || activePackage.status || localizePackageStatus(this.homey, activePackage.status) || '').trim();
     const sender = activePackage.sender || activePackage.title || activePackage.sourceDisplayName || 'PostNL';
     const tracking = activePackage.barcode || activePackage.id || '';
-    const headline = this._deliveryHeadline(activePackage, language);
+    const headline = this._deliveryHeadline(activePackage, true);
     // Only re-render when something visible changed (progress in 1% steps).
     const key = JSON.stringify([sender, status, headline, tracking, Math.round(progress * 100), windowStartPct, windowEndPct, timelineStart, timelineMid, timelineEnd]);
     return {
@@ -610,7 +634,7 @@ class PostNLDevice extends Homey.Device {
   }
 
   _packageImageKeyFor(parcel) {
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
+    const language = appLanguage(this.homey);
     return parcel ? this._deliveryCardOptions(parcel, language).key : `none:${language}`;
   }
 
@@ -658,12 +682,12 @@ class PostNLDevice extends Homey.Device {
   }
 
   async getNoMailPlaceholderImage() {
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
+    const language = appLanguage(this.homey);
     const cacheKey = `no-mail-placeholder:${language}`;
     if (this._letterImageCache.has(cacheKey)) return this._letterImageCache.get(cacheKey);
 
-    const filePath = path.join(__dirname, '..', '..', 'assets', `no-mail-${language}.png`);
-    const buffer = await fs.promises.readFile(filePath);
+    const assetFor = code => path.join(__dirname, '..', '..', 'assets', `no-mail-${code}.png`);
+    const buffer = await fs.promises.readFile(assetFor(language)).catch(() => fs.promises.readFile(assetFor('en')));
     if (!buffer?.length) throw new Error('PostNL fallback image is empty');
 
     const image = await this.homey.images.createImage();
@@ -697,10 +721,10 @@ class PostNLDevice extends Homey.Device {
   }
 
   async getNoPackagePlaceholderImage() {
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
+    const language = appLanguage(this.homey);
     const cacheKey = `no-package:${language}`;
     if (this._packageImageCache.has(cacheKey)) return this._packageImageCache.get(cacheKey);
-    const buffer = renderNoPackageCard({ language, vanPng: loadDeliveryVan() });
+    const buffer = renderNoPackageCard({ label: this._noParcelLabel(), vanPng: loadDeliveryVan() });
     const image = await this.homey.images.createImage();
     image.setStream(async stream => {
       stream.contentType = 'image/png';
@@ -745,7 +769,7 @@ class PostNLDevice extends Homey.Device {
     const packageDeliveryDate = nextPackage?.deliveryDate || nextPackage?.deliveryWindowFrom || nextPackage?.deliveryWindowTo || null;
     const packageDeliveryWindow = nextPackage?.deliveryWindow || this.api.formatWindow(nextPackage?.deliveryWindowFrom, nextPackage?.deliveryWindowTo) || '';
     const updated = snapshot.updatedAt
-      ? new Intl.DateTimeFormat(this.homey.i18n.getLanguage() === 'nl' ? 'nl-NL' : 'en-GB', { timeZone: this.homey.clock.getTimezone(), dateStyle: 'short', timeStyle: 'short' }).format(new Date(snapshot.updatedAt))
+      ? new Intl.DateTimeFormat(intlLocale(this.homey), { timeZone: this.homey.clock.getTimezone(), dateStyle: 'short', timeStyle: 'short' }).format(new Date(snapshot.updatedAt))
       : '—';
     const connected = this.api.hasCredentials();
     const officialPackageStatus = nextPackage
@@ -782,13 +806,13 @@ class PostNLDevice extends Homey.Device {
       postnl_package_canonical_status: nextPackage?.canonicalStatus || 'unknown',
       postnl_package_pickup: Boolean(nextPackage?.pickup),
       postnl_package_pickup_point: nextPackage?.pickupPoint || '—',
-      postnl_status: connected ? (this.homey.i18n.getLanguage() === 'nl' ? 'Verbonden' : 'Connected') : (this.homey.i18n.getLanguage() === 'nl' ? 'Niet verbonden' : 'Not connected'),
+      postnl_status: this.homey.__(connected ? 'status.connected' : 'status.not_connected'),
       postnl_last_update: updated,
     };
     for (const [capability, value] of Object.entries(values)) if (this.hasCapability(capability)) await this.setCapabilityValue(capability, value).catch(this.error);
 
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
-    const imageTitle = language === 'nl' ? 'Laatste poststuk' : 'Latest mail item';
+    const language = appLanguage(this.homey);
+    const imageTitle = this.homey.__('camera.latest_mail');
     const latestWithImage = [...currentMail]
       .sort((a, b) => new Date(b.deliveryDate || 0) - new Date(a.deliveryDate || 0))
       .find(item => item?.imageData);

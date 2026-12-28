@@ -1,7 +1,18 @@
 {
   "name": {
     "en": "My Packages",
-    "nl": "Mijn Pakketten"
+    "nl": "Mijn Pakketten",
+    "de": "Meine Pakete",
+    "fr": "Mes colis",
+    "it": "I miei pacchi",
+    "sv": "Mina paket",
+    "no": "Mine pakker",
+    "es": "Mis paquetes",
+    "da": "Mine pakker",
+    "ru": "Мои посылки",
+    "pl": "Moje paczki",
+    "ko": "내 소포",
+    "ar": "طرودي"
   },
   "height": 360,
   "api": {

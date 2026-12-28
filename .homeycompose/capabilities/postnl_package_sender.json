@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Parcel sender",
-    "nl": "Afzender pakket"
+    "nl": "Afzender pakket",
+    "de": "Paketabsender",
+    "fr": "Expéditeur du colis",
+    "it": "Mittente del pacco",
+    "sv": "Paketavsändare",
+    "no": "Avsender av pakken",
+    "es": "Remitente del paquete",
+    "da": "Afsender af pakken",
+    "ru": "Отправитель посылки",
+    "pl": "Nadawca paczki",
+    "ko": "소포 발송인",
+    "ar": "مرسل الطرد"
   },
   "getable": true,
   "setable": false,

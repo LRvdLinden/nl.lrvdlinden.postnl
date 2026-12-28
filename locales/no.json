@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL er ikke tilkoblet.",
+    "enter_credentials": "Skriv inn e-postadressen og passordet ditt for PostNL.",
+    "login_rejected": "PostNL godtok ikke påloggingsopplysningene.",
+    "login_changed": "PostNL-påloggingssiden svarte uventet. Prøv igjen senere.",
+    "login_failed": "Påloggingen til PostNL mislyktes.",
+    "login_expired": "PostNL-påloggingen din er utløpt. Bruk Reparer på enheten Min PostNL for å logge på igjen.",
+    "too_many_redirects": "PostNL-påloggingen ble sittende fast i en omdirigeringssløyfe. Prøv igjen.",
+    "invalid_response": "PostNL returnerte et ugyldig svar.",
+    "image_too_large": "Postskanningen er for stor.",
+    "mail_unavailable": "Min post er midlertidig utilgjengelig."
+  },
+  "device": {
+    "name": "Min PostNL"
+  },
+  "pair": {
+    "title": "Koble til PostNL-konto",
+    "subtitle": "Logg på direkte med de samme opplysningene som på jouw.postnl.nl.",
+    "email": "E-postadresse",
+    "password": "Passord",
+    "connect": "Koble til",
+    "hint": "Passordet ditt brukes bare til å logge på PostNL. Homey lagrer deretter tokenene, ikke passordet ditt.",
+    "missing": "Skriv inn e-postadressen og passordet ditt.",
+    "language_marker": "no"
+  },
+  "repair": {
+    "title": "Koble til PostNL på nytt",
+    "subtitle": "Logg på igjen med de samme opplysningene som på jouw.postnl.nl.",
+    "connect": "Koble til på nytt"
+  },
+  "settings": {
+    "heading": "Kontoer administreres per enhet.",
+    "add": "Legg til en ny PostNL-konto via Legg til enhet → PostNL.",
+    "repair": "Hvis en konto utløper, bruker du Reparer på den aktuelle Min PostNL-enheten."
+  },
+  "more_apps": {
+    "section": "Oppdag",
+    "title": "Flere apper fra utvikleren",
+    "subtitle": "Apper for iPhone, iPad, Apple TV og Homey",
+    "action": "Vis",
+    "a11y": "Åpne lrvdlinden.app for å se flere apper fra utvikleren"
+  },
+  "status": {
+    "connected": "Tilkoblet",
+    "not_connected": "Ikke tilkoblet"
+  },
+  "camera": {
+    "my_delivery": "Min levering",
+    "latest_mail": "Siste postsending"
+  },
+  "shipment": {
+    "parcel": "Pakke"
+  },
+  "headline": {
+    "today": "I dag mellom __from__ og __to__",
+    "tomorrow": "I morgen mellom __from__ og __to__",
+    "date": "__date__ mellom __from__ og __to__",
+    "on_the_way": "Pakke underveis"
+  },
+  "image": {
+    "no_parcel": "Ingen pakke er underveis akkurat nå"
+  },
+  "package_status": {
+    "delivered": "Levert",
+    "transit": "Underveis",
+    "out": "Ute for levering",
+    "announced": "Varslet",
+    "accepted": "Mottatt av transportøren",
+    "picked": "Hentet",
+    "ready": "Klar til henting",
+    "attempt": "Leveringsforsøk utført",
+    "delayed": "Forsinket",
+    "cancelled": "Kansellert",
+    "returned": "Returnert",
+    "returning": "Returneres",
+    "customs": "Tollbehandling",
+    "exception": "Leveringsproblem",
+    "unknown": "Ukjent status"
+  },
+  "global_tokens": {
+    "mail_expected": "Post forventes",
+    "mail_count": "Postsendinger",
+    "mail_id": "ID for siste postsending",
+    "mail_title": "Siste postsending",
+    "mail_sender": "Avsender av siste postsending",
+    "mail_date": "Leveringsdato for siste postsending",
+    "mail_unread": "Siste postsending ulest",
+    "package_count": "Pakker underveis",
+    "package_id": "ID for gjeldende pakke",
+    "package_sender": "Avsender av pakken",
+    "package_receiver": "Mottaker av pakken",
+    "package_title": "Pakke",
+    "package_barcode": "Pakkens strekkode",
+    "package_status": "Pakkestatus",
+    "package_status_raw": "Offisiell PostNL-status",
+    "package_status_code": "Offisiell PostNL-statuskode",
+    "package_status_event": "Siste PostNL-statushendelse",
+    "package_status_event_time": "Tidspunkt for siste PostNL-status",
+    "package_delivery_date": "Pakkens leveringsdato",
+    "package_delivery_window": "Pakkens leveringsvindu",
+    "package_delivery_window_from": "Pakkens leveringsvindu fra",
+    "package_delivery_window_to": "Pakkens leveringsvindu til",
+    "package_delivery_window_type": "Type leveringsvindu for pakken",
+    "package_details_url": "Pakkens sporingslenke",
+    "package_shipment_type": "Pakkens forsendelsestype",
+    "package_delivery_address_type": "Type leveringsadresse for pakken",
+    "package_direction": "Pakkens retning",
+    "package_created_at": "Pakke opprettet",
+    "package_delivered": "Pakke levert",
+    "package_shared_from": "Pakke delt fra",
+    "package_source_account_id": "Pakkens kildekonto-ID",
+    "package_tracking": "Pakkens sporingsnummer",
+    "package_weight": "Pakkevekt",
+    "package_weight_kg": "Pakkevekt (kg)",
+    "package_dimensions": "Pakkemål",
+    "package_dimension_length": "Pakkelengde (cm)",
+    "package_dimension_width": "Pakkebredde (cm)",
+    "package_dimension_height": "Pakkehøyde (cm)",
+    "package_status_history": "Pakkens fullstendige statushistorikk",
+    "package_observation_code": "PostNL-observasjonskode",
+    "package_canonical_status": "Standard pakkestatus",
+    "package_pickup": "Levering til PostNL-punkt",
+    "package_pickup_point": "PostNL-punkt",
+    "next_delivery": "Neste levering",
+    "connection_status": "PostNL-tilkoblingsstatus",
+    "last_update": "Siste PostNL-oppdatering",
+    "old_status": "Forrige pakkestatus",
+    "last_error": "Siste PostNL-feil",
+    "last_trigger": "Siste PostNL-utløser",
+    "last_trigger_time": "Tidspunkt for siste PostNL-utløser",
+    "package_image": "Pakkebilde",
+    "mail_image": "Skanning av siste postsending"
+  }
+}

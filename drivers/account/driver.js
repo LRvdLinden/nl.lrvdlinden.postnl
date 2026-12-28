@@ -41,60 +41,60 @@ class PostNLDriver extends Homey.Driver {
 
   _globalTokenDefinitions() {
     return {
-      mail_expected: { type: 'boolean', en: 'Mail expected', nl: 'Post verwacht' },
-      mail_count: { type: 'number', en: 'Mail items', nl: 'Poststukken' },
-      mail_id: { type: 'string', en: 'Latest mail item ID', nl: 'Laatste poststuk-ID' },
-      mail_title: { type: 'string', en: 'Latest mail item', nl: 'Laatste poststuk' },
-      mail_sender: { type: 'string', en: 'Latest mail sender', nl: 'Afzender laatste poststuk' },
-      mail_date: { type: 'string', en: 'Latest mail delivery date', nl: 'Bezorgdatum laatste poststuk' },
-      mail_unread: { type: 'boolean', en: 'Latest mail unread', nl: 'Laatste poststuk ongelezen' },
-      package_count: { type: 'number', en: 'Parcels underway', nl: 'Pakketten onderweg' },
-      package_id: { type: 'string', en: 'Current parcel ID', nl: 'Huidig pakket-ID' },
-      package_sender: { type: 'string', en: 'Parcel sender', nl: 'Afzender pakket' },
-      package_receiver: { type: 'string', en: 'Parcel receiver', nl: 'Ontvanger pakket' },
-      package_title: { type: 'string', en: 'Parcel', nl: 'Pakket' },
-      package_barcode: { type: 'string', en: 'Parcel barcode', nl: 'Barcode pakket' },
-      package_status: { type: 'string', en: 'Parcel status', nl: 'Pakketstatus' },
-      package_status_raw: { type: 'string', en: 'Official PostNL status', nl: 'Officiële PostNL-status' },
-      package_status_code: { type: 'string', en: 'Official PostNL status code', nl: 'Officiële PostNL-statuscode' },
-      package_status_event: { type: 'string', en: 'Latest PostNL status event', nl: 'Laatste PostNL-statusgebeurtenis' },
-      package_status_event_time: { type: 'string', en: 'Latest PostNL status time', nl: 'Tijdstip laatste PostNL-status' },
-      package_delivery_date: { type: 'string', en: 'Parcel delivery date', nl: 'Bezorgdatum pakket' },
-      package_delivery_window: { type: 'string', en: 'Parcel delivery window', nl: 'Bezorgvenster pakket' },
-      package_delivery_window_from: { type: 'string', en: 'Parcel delivery window from', nl: 'Bezorgvenster pakket vanaf' },
-      package_delivery_window_to: { type: 'string', en: 'Parcel delivery window to', nl: 'Bezorgvenster pakket tot' },
-      package_delivery_window_type: { type: 'string', en: 'Parcel delivery window type', nl: 'Type bezorgvenster pakket' },
-      package_details_url: { type: 'string', en: 'Parcel tracking URL', nl: 'Tracking-URL pakket' },
-      package_shipment_type: { type: 'string', en: 'Parcel shipment type', nl: 'Zendingstype pakket' },
-      package_delivery_address_type: { type: 'string', en: 'Parcel delivery address type', nl: 'Type bezorgadres pakket' },
-      package_direction: { type: 'string', en: 'Parcel direction', nl: 'Richting pakket' },
-      package_created_at: { type: 'string', en: 'Parcel created at', nl: 'Pakket aangemaakt op' },
-      package_delivered: { type: 'boolean', en: 'Parcel delivered', nl: 'Pakket bezorgd' },
-      package_shared_from: { type: 'string', en: 'Parcel shared from', nl: 'Pakket gedeeld via' },
-      package_source_account_id: { type: 'string', en: 'Parcel source account ID', nl: 'Bronaccount-ID pakket' },
-      package_tracking: { type: 'string', en: 'Parcel tracking number', nl: 'Trackingnummer pakket' },
-      package_weight: { type: 'string', en: 'Parcel weight', nl: 'Gewicht pakket' },
-      package_weight_kg: { type: 'number', en: 'Parcel weight (kg)', nl: 'Gewicht pakket (kg)' },
-      package_dimensions: { type: 'string', en: 'Parcel dimensions', nl: 'Afmetingen pakket' },
-      package_dimension_length: { type: 'number', en: 'Parcel length (cm)', nl: 'Lengte pakket (cm)' },
-      package_dimension_width: { type: 'number', en: 'Parcel width (cm)', nl: 'Breedte pakket (cm)' },
-      package_dimension_height: { type: 'number', en: 'Parcel height (cm)', nl: 'Hoogte pakket (cm)' },
-      package_status_history: { type: 'string', en: 'Full parcel status history', nl: 'Volledige pakketstatus-history' },
-      package_observation_code: { type: 'string', en: 'PostNL observation code', nl: 'PostNL observationCode' },
-      package_canonical_status: { type: 'string', en: 'Canonical parcel status', nl: 'Canonieke pakketstatus' },
-      package_pickup: { type: 'boolean', en: 'PostNL Point delivery', nl: 'Bezorging bij PostNL-punt' },
-      package_pickup_point: { type: 'string', en: 'PostNL Point', nl: 'PostNL-punt' },
-      next_delivery: { type: 'string', en: 'Next delivery', nl: 'Volgende bezorging' },
-      connection_status: { type: 'string', en: 'PostNL connection status', nl: 'PostNL-verbindingsstatus' },
-      last_update: { type: 'string', en: 'Last PostNL update', nl: 'Laatste PostNL-update' },
-      old_status: { type: 'string', en: 'Previous parcel status', nl: 'Vorige pakketstatus' },
-      last_error: { type: 'string', en: 'Last PostNL error', nl: 'Laatste PostNL-fout' },
-      last_trigger: { type: 'string', en: 'Last PostNL trigger', nl: 'Laatste PostNL-trigger' },
-      last_trigger_time: { type: 'string', en: 'Last PostNL trigger time', nl: 'Tijdstip laatste PostNL-trigger' },
+      mail_expected: { type: 'boolean' },
+      mail_count: { type: 'number' },
+      mail_id: { type: 'string' },
+      mail_title: { type: 'string' },
+      mail_sender: { type: 'string' },
+      mail_date: { type: 'string' },
+      mail_unread: { type: 'boolean' },
+      package_count: { type: 'number' },
+      package_id: { type: 'string' },
+      package_sender: { type: 'string' },
+      package_receiver: { type: 'string' },
+      package_title: { type: 'string' },
+      package_barcode: { type: 'string' },
+      package_status: { type: 'string' },
+      package_status_raw: { type: 'string' },
+      package_status_code: { type: 'string' },
+      package_status_event: { type: 'string' },
+      package_status_event_time: { type: 'string' },
+      package_delivery_date: { type: 'string' },
+      package_delivery_window: { type: 'string' },
+      package_delivery_window_from: { type: 'string' },
+      package_delivery_window_to: { type: 'string' },
+      package_delivery_window_type: { type: 'string' },
+      package_details_url: { type: 'string' },
+      package_shipment_type: { type: 'string' },
+      package_delivery_address_type: { type: 'string' },
+      package_direction: { type: 'string' },
+      package_created_at: { type: 'string' },
+      package_delivered: { type: 'boolean' },
+      package_shared_from: { type: 'string' },
+      package_source_account_id: { type: 'string' },
+      package_tracking: { type: 'string' },
+      package_weight: { type: 'string' },
+      package_weight_kg: { type: 'number' },
+      package_dimensions: { type: 'string' },
+      package_dimension_length: { type: 'number' },
+      package_dimension_width: { type: 'number' },
+      package_dimension_height: { type: 'number' },
+      package_status_history: { type: 'string' },
+      package_observation_code: { type: 'string' },
+      package_canonical_status: { type: 'string' },
+      package_pickup: { type: 'boolean' },
+      package_pickup_point: { type: 'string' },
+      next_delivery: { type: 'string' },
+      connection_status: { type: 'string' },
+      last_update: { type: 'string' },
+      old_status: { type: 'string' },
+      last_error: { type: 'string' },
+      last_trigger: { type: 'string' },
+      last_trigger_time: { type: 'string' },
       // Global image tokens are available in every Flow, whichever card started
       // it (unlike trigger tokens, which only exist when that card fired).
-      package_image: { type: 'image', en: 'Parcel image', nl: 'Pakketafbeelding' },
-      mail_image: { type: 'image', en: 'Latest mail scan', nl: 'Scan laatste poststuk' },
+      package_image: { type: 'image' },
+      mail_image: { type: 'image' },
     };
   }
 
@@ -104,15 +104,14 @@ class PostNLDriver extends Homey.Driver {
 
   async ensureGlobalTokens(device) {
     const deviceKey = this._globalTokenDeviceKey(device);
-    const language = this.homey.i18n.getLanguage() === 'nl' ? 'nl' : 'en';
-    const deviceName = device?.getName?.() || (language === 'nl' ? 'Mijn PostNL' : 'My PostNL');
+    const deviceName = device?.getName?.() || this.homey.__('device.name');
     if (!this._globalTokens) this._globalTokens = new Map();
     if (!this._globalTokens.has(deviceKey)) this._globalTokens.set(deviceKey, new Map());
     const set = this._globalTokens.get(deviceKey);
     for (const [name, definition] of Object.entries(this._globalTokenDefinitions())) {
       if (set.has(name)) continue;
       const id = `postnl_${deviceKey}_${name}`;
-      const title = `${deviceName} · ${definition[language] || definition.en}`;
+      const title = `${deviceName} · ${this.homey.__(`global_tokens.${name}`)}`;
       let token;
       try {
         token = await this.homey.flow.createToken(id, { type: definition.type, title });
@@ -201,7 +200,7 @@ class PostNLDriver extends Homey.Driver {
     if (!username) throw new Error('PostNL did not return an account identifier.');
     const stable = crypto.createHash('sha256').update(username.toLowerCase()).digest('hex').slice(0, 24);
     return {
-      name: this.homey.i18n.getLanguage() === 'nl' ? 'Mijn PostNL' : 'My PostNL',
+      name: this.homey.__('device.name'),
       data: { id: `postnl-${stable}` },
       store: {
         username,

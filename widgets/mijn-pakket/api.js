@@ -2,7 +2,7 @@
 const localizePackageStatus = require('../../lib/status-i18n');
 function timestamp(item){const value=item?.deliveryDate||item?.deliveryWindowFrom||item?.updatedAt||item?.createdAt||0;const time=Date.parse(value);return Number.isFinite(time)?time:0;}
 function str(...values){for(const value of values){if(value===0)return'0';if(value!==undefined&&value!==null&&String(value).trim())return String(value).trim();}return'';}
-function shipmentType(homey,value){const raw=str(value);if(!raw)return'';return homey.i18n.getLanguage()==='nl'&&/^parcel$/i.test(raw)?'Pakket':raw;}
+function shipmentType(homey,value){const raw=str(value);if(!raw)return'';return /^parcel$/i.test(raw)?homey.__('shipment.parcel'):raw;}
 function getDevice(homey,id){const device=homey.drivers.getDriver('account').getDevices().find(d=>d.getId()===id);if(!device)throw new Error('PostNL device not found.');return device;}
 module.exports={
  async getData({homey,query}){

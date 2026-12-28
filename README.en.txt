@@ -1,9 +1,3 @@
-PostNL brings expected mail and parcels into Homey.
+Know exactly when the doorbell is going to ring. Your PostNL parcels and expected mail show up in Homey with the sender, current status and delivery window, so you can plan your day around the delivery instead of waiting at the door.
 
-- My Post with current mail and 21 days of local history.
-- My Packages with parcel list and detail popup.
-- Package Details widget with PostNL van, delivery window and live progress.
-- Device capabilities and Flow cards for mail, parcels and delivery windows.
-
-Installation and account linking:
-https://community.homey.app/t/app-pro-postnl-for-homey/159674
+Flows react the moment a parcel is announced, a delivery window becomes known, the status changes or a parcel is delivered, and can send the matching delivery image along with your notification. Dashboard widgets show your mail, your recent parcels, the delivery that is on its way and the full parcel journey, and each PostNL account gets its own device.

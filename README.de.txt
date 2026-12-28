@@ -1,0 +1,3 @@
+Wisse genau, wann es klingelt. Deine PostNL-Pakete und erwartete Post erscheinen in Homey mit Absender, aktuellem Status und Zustellfenster, damit du deinen Tag nach der Zustellung planen kannst, statt an der Tür zu warten.
+
+Flows reagieren, sobald ein Paket angekündigt wird, ein Zustellfenster bekannt ist, sich der Status ändert oder ein Paket zugestellt wurde, und können das passende Zustellbild mit deiner Benachrichtigung senden. Dashboard-Widgets zeigen deine Post, deine letzten Pakete, die laufende Zustellung und den kompletten Paketverlauf, und jedes PostNL-Konto erhält ein eigenes Gerät.

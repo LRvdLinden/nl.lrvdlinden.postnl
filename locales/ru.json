@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL не подключён.",
+    "enter_credentials": "Введите адрес электронной почты и пароль PostNL.",
+    "login_rejected": "PostNL не принял эти данные для входа.",
+    "login_changed": "Страница входа PostNL ответила неожиданно. Повторите попытку позже.",
+    "login_failed": "Не удалось войти в PostNL.",
+    "login_expired": "Срок входа в PostNL истёк. Используйте «Восстановить» на устройстве «Мой PostNL», чтобы войти снова.",
+    "too_many_redirects": "Вход в PostNL зациклился на перенаправлениях. Повторите попытку.",
+    "invalid_response": "PostNL вернул недопустимый ответ.",
+    "image_too_large": "Скан почты слишком большой.",
+    "mail_unavailable": "«Моя почта» временно недоступна."
+  },
+  "device": {
+    "name": "Мой PostNL"
+  },
+  "pair": {
+    "title": "Подключить аккаунт PostNL",
+    "subtitle": "Войдите с теми же данными, что и на jouw.postnl.nl.",
+    "email": "Адрес электронной почты",
+    "password": "Пароль",
+    "connect": "Подключить",
+    "hint": "Пароль используется только для входа в PostNL. Затем Homey хранит полученные токены, а не пароль.",
+    "missing": "Введите адрес электронной почты и пароль.",
+    "language_marker": "ru"
+  },
+  "repair": {
+    "title": "Повторно подключить PostNL",
+    "subtitle": "Войдите снова с теми же данными, что и на jouw.postnl.nl.",
+    "connect": "Подключить снова"
+  },
+  "settings": {
+    "heading": "Аккаунты настраиваются для каждого устройства отдельно.",
+    "add": "Добавьте ещё один аккаунт PostNL через «Добавить устройство» → PostNL.",
+    "repair": "Если срок входа истёк, используйте «Восстановить» на нужном устройстве «Мой PostNL»."
+  },
+  "more_apps": {
+    "section": "Откройте для себя",
+    "title": "Другие приложения разработчика",
+    "subtitle": "Приложения для iPhone, iPad, Apple TV и Homey",
+    "action": "Открыть",
+    "a11y": "Открыть lrvdlinden.app, чтобы увидеть другие приложения разработчика"
+  },
+  "status": {
+    "connected": "Подключено",
+    "not_connected": "Не подключено"
+  },
+  "camera": {
+    "my_delivery": "Моя доставка",
+    "latest_mail": "Последнее отправление"
+  },
+  "shipment": {
+    "parcel": "Посылка"
+  },
+  "headline": {
+    "today": "Сегодня с __from__ до __to__",
+    "tomorrow": "Завтра с __from__ до __to__",
+    "date": "__date__ с __from__ до __to__",
+    "on_the_way": "Посылка в пути"
+  },
+  "image": {
+    "no_parcel": "Сейчас посылок в пути нет"
+  },
+  "package_status": {
+    "delivered": "Доставлено",
+    "transit": "В пути",
+    "out": "Передана курьеру",
+    "announced": "Зарегистрировано",
+    "accepted": "Принято перевозчиком",
+    "picked": "Забрано",
+    "ready": "Готово к выдаче",
+    "attempt": "Попытка доставки",
+    "delayed": "Задерживается",
+    "cancelled": "Отменено",
+    "returned": "Возвращено",
+    "returning": "Возвращается",
+    "customs": "Таможенное оформление",
+    "exception": "Проблема с доставкой",
+    "unknown": "Неизвестный статус"
+  },
+  "global_tokens": {
+    "mail_expected": "Ожидается почта",
+    "mail_count": "Почтовые отправления",
+    "mail_id": "ID последнего отправления",
+    "mail_title": "Последнее отправление",
+    "mail_sender": "Отправитель последнего отправления",
+    "mail_date": "Дата доставки последнего отправления",
+    "mail_unread": "Последнее отправление не прочитано",
+    "package_count": "Посылки в пути",
+    "package_id": "ID текущей посылки",
+    "package_sender": "Отправитель посылки",
+    "package_receiver": "Получатель посылки",
+    "package_title": "Посылка",
+    "package_barcode": "Штрихкод посылки",
+    "package_status": "Статус посылки",
+    "package_status_raw": "Официальный статус PostNL",
+    "package_status_code": "Официальный код статуса PostNL",
+    "package_status_event": "Последнее событие статуса PostNL",
+    "package_status_event_time": "Время последнего статуса PostNL",
+    "package_delivery_date": "Дата доставки посылки",
+    "package_delivery_window": "Интервал доставки посылки",
+    "package_delivery_window_from": "Начало интервала доставки посылки",
+    "package_delivery_window_to": "Конец интервала доставки посылки",
+    "package_delivery_window_type": "Тип интервала доставки посылки",
+    "package_details_url": "Ссылка для отслеживания посылки",
+    "package_shipment_type": "Тип отправления посылки",
+    "package_delivery_address_type": "Тип адреса доставки посылки",
+    "package_direction": "Направление посылки",
+    "package_created_at": "Посылка создана",
+    "package_delivered": "Посылка доставлена",
+    "package_shared_from": "Посылка передана от",
+    "package_source_account_id": "ID исходного аккаунта посылки",
+    "package_tracking": "Трек-номер посылки",
+    "package_weight": "Вес посылки",
+    "package_weight_kg": "Вес посылки (кг)",
+    "package_dimensions": "Размеры посылки",
+    "package_dimension_length": "Длина посылки (см)",
+    "package_dimension_width": "Ширина посылки (см)",
+    "package_dimension_height": "Высота посылки (см)",
+    "package_status_history": "Полная история статусов посылки",
+    "package_observation_code": "Код наблюдения PostNL",
+    "package_canonical_status": "Стандартный статус посылки",
+    "package_pickup": "Доставка в пункт PostNL",
+    "package_pickup_point": "Пункт PostNL",
+    "next_delivery": "Следующая доставка",
+    "connection_status": "Состояние подключения PostNL",
+    "last_update": "Последнее обновление PostNL",
+    "old_status": "Предыдущий статус посылки",
+    "last_error": "Последняя ошибка PostNL",
+    "last_trigger": "Последний триггер PostNL",
+    "last_trigger_time": "Время последнего триггера PostNL",
+    "package_image": "Изображение посылки",
+    "mail_image": "Скан последнего отправления"
+  }
+}

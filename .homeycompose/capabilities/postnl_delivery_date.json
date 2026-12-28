@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Delivery date",
-    "nl": "Bezorgdatum"
+    "nl": "Bezorgdatum",
+    "de": "Zustelldatum",
+    "fr": "Date de livraison",
+    "it": "Data di consegna",
+    "sv": "Leveransdatum",
+    "no": "Leveringsdato",
+    "es": "Fecha de entrega",
+    "da": "Leveringsdato",
+    "ru": "Дата доставки",
+    "pl": "Data doręczenia",
+    "ko": "배송일",
+    "ar": "تاريخ التوصيل"
   },
   "getable": true,
   "setable": false,

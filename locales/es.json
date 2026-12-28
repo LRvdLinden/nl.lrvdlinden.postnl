@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL no está conectado.",
+    "enter_credentials": "Introduce tu correo electrónico y tu contraseña de PostNL.",
+    "login_rejected": "PostNL no ha aceptado estos datos de acceso.",
+    "login_changed": "La página de inicio de sesión de PostNL respondió de forma inesperada. Inténtalo de nuevo más tarde.",
+    "login_failed": "No se ha podido iniciar sesión en PostNL.",
+    "login_expired": "Tu sesión de PostNL ha caducado. Usa Reparar en el dispositivo Mi PostNL para volver a iniciar sesión.",
+    "too_many_redirects": "El inicio de sesión de PostNL se quedó en un bucle de redirecciones. Inténtalo de nuevo.",
+    "invalid_response": "PostNL ha devuelto una respuesta no válida.",
+    "image_too_large": "El escaneo del correo es demasiado grande.",
+    "mail_unavailable": "Mi correo no está disponible temporalmente."
+  },
+  "device": {
+    "name": "Mi PostNL"
+  },
+  "pair": {
+    "title": "Conectar cuenta de PostNL",
+    "subtitle": "Inicia sesión directamente con los mismos datos que usas en jouw.postnl.nl.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "connect": "Conectar",
+    "hint": "Tu contraseña solo se usa para iniciar sesión en PostNL. Después, Homey guarda los tokens obtenidos, no tu contraseña.",
+    "missing": "Introduce tu correo electrónico y tu contraseña.",
+    "language_marker": "es"
+  },
+  "repair": {
+    "title": "Volver a conectar PostNL",
+    "subtitle": "Vuelve a iniciar sesión con los mismos datos que usas en jouw.postnl.nl.",
+    "connect": "Volver a conectar"
+  },
+  "settings": {
+    "heading": "Las cuentas se gestionan por dispositivo.",
+    "add": "Añade otra cuenta de PostNL desde Añadir dispositivo → PostNL.",
+    "repair": "Si una cuenta caduca, usa Reparar en el dispositivo Mi PostNL correspondiente."
+  },
+  "more_apps": {
+    "section": "Descubrir",
+    "title": "Más apps del desarrollador",
+    "subtitle": "Apps para iPhone, iPad, Apple TV y Homey",
+    "action": "Ver",
+    "a11y": "Abrir lrvdlinden.app para ver más apps del desarrollador"
+  },
+  "status": {
+    "connected": "Conectado",
+    "not_connected": "No conectado"
+  },
+  "camera": {
+    "my_delivery": "Mi entrega",
+    "latest_mail": "Último envío postal"
+  },
+  "shipment": {
+    "parcel": "Paquete"
+  },
+  "headline": {
+    "today": "Hoy entre las __from__ y las __to__",
+    "tomorrow": "Mañana entre las __from__ y las __to__",
+    "date": "__date__ entre las __from__ y las __to__",
+    "on_the_way": "Paquete en camino"
+  },
+  "image": {
+    "no_parcel": "Ahora mismo no hay ningún paquete en camino"
+  },
+  "package_status": {
+    "delivered": "Entregado",
+    "transit": "En tránsito",
+    "out": "En reparto",
+    "announced": "Anunciado",
+    "accepted": "Aceptado por el transportista",
+    "picked": "Recogido",
+    "ready": "Listo para recoger",
+    "attempt": "Intento de entrega realizado",
+    "delayed": "Retrasado",
+    "cancelled": "Cancelado",
+    "returned": "Devuelto",
+    "returning": "En devolución",
+    "customs": "Trámite aduanero",
+    "exception": "Incidencia en la entrega",
+    "unknown": "Estado desconocido"
+  },
+  "global_tokens": {
+    "mail_expected": "Correo previsto",
+    "mail_count": "Envíos postales",
+    "mail_id": "ID del último envío postal",
+    "mail_title": "Último envío postal",
+    "mail_sender": "Remitente del último envío",
+    "mail_date": "Fecha de entrega del último envío",
+    "mail_unread": "Último envío no leído",
+    "package_count": "Paquetes en camino",
+    "package_id": "ID del paquete actual",
+    "package_sender": "Remitente del paquete",
+    "package_receiver": "Destinatario del paquete",
+    "package_title": "Paquete",
+    "package_barcode": "Código de barras del paquete",
+    "package_status": "Estado del paquete",
+    "package_status_raw": "Estado oficial de PostNL",
+    "package_status_code": "Código de estado oficial de PostNL",
+    "package_status_event": "Último evento de estado de PostNL",
+    "package_status_event_time": "Hora del último estado de PostNL",
+    "package_delivery_date": "Fecha de entrega del paquete",
+    "package_delivery_window": "Franja de entrega del paquete",
+    "package_delivery_window_from": "Inicio de la franja de entrega del paquete",
+    "package_delivery_window_to": "Fin de la franja de entrega del paquete",
+    "package_delivery_window_type": "Tipo de franja de entrega del paquete",
+    "package_details_url": "URL de seguimiento del paquete",
+    "package_shipment_type": "Tipo de envío del paquete",
+    "package_delivery_address_type": "Tipo de dirección de entrega del paquete",
+    "package_direction": "Dirección del paquete",
+    "package_created_at": "Paquete creado el",
+    "package_delivered": "Paquete entregado",
+    "package_shared_from": "Paquete compartido desde",
+    "package_source_account_id": "ID de la cuenta de origen del paquete",
+    "package_tracking": "Número de seguimiento del paquete",
+    "package_weight": "Peso del paquete",
+    "package_weight_kg": "Peso del paquete (kg)",
+    "package_dimensions": "Dimensiones del paquete",
+    "package_dimension_length": "Longitud del paquete (cm)",
+    "package_dimension_width": "Anchura del paquete (cm)",
+    "package_dimension_height": "Altura del paquete (cm)",
+    "package_status_history": "Historial completo de estados del paquete",
+    "package_observation_code": "Código de observación de PostNL",
+    "package_canonical_status": "Estado estándar del paquete",
+    "package_pickup": "Entrega en punto PostNL",
+    "package_pickup_point": "Punto PostNL",
+    "next_delivery": "Próxima entrega",
+    "connection_status": "Estado de la conexión con PostNL",
+    "last_update": "Última actualización de PostNL",
+    "old_status": "Estado anterior del paquete",
+    "last_error": "Último error de PostNL",
+    "last_trigger": "Último disparador de PostNL",
+    "last_trigger_time": "Hora del último disparador de PostNL",
+    "package_image": "Imagen del paquete",
+    "mail_image": "Escaneo del último envío"
+  }
+}

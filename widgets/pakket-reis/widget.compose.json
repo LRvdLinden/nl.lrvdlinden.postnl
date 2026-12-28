@@ -1,7 +1,18 @@
 {
   "name": {
     "en": "Parcel Journey",
-    "nl": "Reis van je pakket"
+    "nl": "Reis van je pakket",
+    "de": "Paketverlauf",
+    "fr": "Parcours du colis",
+    "it": "Percorso del pacco",
+    "sv": "Paketets resa",
+    "no": "Pakkens reise",
+    "es": "Recorrido del paquete",
+    "da": "Pakkens rejse",
+    "ru": "Путь посылки",
+    "pl": "Podróż paczki",
+    "ko": "소포 이동 경로",
+    "ar": "رحلة الطرد"
   },
   "height": 420,
   "api": {

@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL ist nicht verbunden.",
+    "enter_credentials": "Gib deine PostNL-E-Mail-Adresse und dein Passwort ein.",
+    "login_rejected": "PostNL hat diese Anmeldedaten nicht akzeptiert.",
+    "login_changed": "Die PostNL-Anmeldeseite hat unerwartet reagiert. Bitte versuche es später erneut.",
+    "login_failed": "Die Anmeldung bei PostNL ist fehlgeschlagen.",
+    "login_expired": "Deine PostNL-Anmeldung ist abgelaufen. Nutze „Reparieren“ beim Gerät „Mein PostNL“, um dich erneut anzumelden.",
+    "too_many_redirects": "Die PostNL-Anmeldung hängt in einer Weiterleitungsschleife. Bitte versuche es erneut.",
+    "invalid_response": "PostNL hat eine ungültige Antwort gesendet.",
+    "image_too_large": "Der Postscan ist zu groß.",
+    "mail_unavailable": "Meine Post ist vorübergehend nicht verfügbar."
+  },
+  "device": {
+    "name": "Mein PostNL"
+  },
+  "pair": {
+    "title": "PostNL-Konto verbinden",
+    "subtitle": "Melde dich direkt mit denselben Daten wie auf jouw.postnl.nl an.",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "connect": "Verbinden",
+    "hint": "Dein Passwort wird nur für die Anmeldung bei PostNL verwendet. Homey speichert danach die erhaltenen Tokens, nicht dein Passwort.",
+    "missing": "Gib deine E-Mail-Adresse und dein Passwort ein.",
+    "language_marker": "de"
+  },
+  "repair": {
+    "title": "PostNL erneut verbinden",
+    "subtitle": "Melde dich erneut mit denselben Daten wie auf jouw.postnl.nl an.",
+    "connect": "Erneut verbinden"
+  },
+  "settings": {
+    "heading": "Konten werden pro Gerät verwaltet.",
+    "add": "Füge über Gerät hinzufügen → PostNL ein weiteres PostNL-Konto hinzu.",
+    "repair": "Läuft ein Konto ab, nutze „Reparieren“ beim betreffenden Gerät „Mein PostNL“."
+  },
+  "more_apps": {
+    "section": "Entdecken",
+    "title": "Weitere Apps des Entwicklers",
+    "subtitle": "Apps für iPhone, iPad, Apple TV und Homey",
+    "action": "Ansehen",
+    "a11y": "lrvdlinden.app öffnen, um weitere Apps des Entwicklers zu sehen"
+  },
+  "status": {
+    "connected": "Verbunden",
+    "not_connected": "Nicht verbunden"
+  },
+  "camera": {
+    "my_delivery": "Meine Zustellung",
+    "latest_mail": "Letztes Poststück"
+  },
+  "shipment": {
+    "parcel": "Paket"
+  },
+  "headline": {
+    "today": "Heute zwischen __from__ und __to__",
+    "tomorrow": "Morgen zwischen __from__ und __to__",
+    "date": "__date__ zwischen __from__ und __to__",
+    "on_the_way": "Paket unterwegs"
+  },
+  "image": {
+    "no_parcel": "Derzeit ist kein Paket unterwegs"
+  },
+  "package_status": {
+    "delivered": "Zugestellt",
+    "transit": "Unterwegs",
+    "out": "In Zustellung",
+    "announced": "Angekündigt",
+    "accepted": "Vom Zusteller angenommen",
+    "picked": "Abgeholt",
+    "ready": "Abholbereit",
+    "attempt": "Zustellversuch unternommen",
+    "delayed": "Verzögert",
+    "cancelled": "Storniert",
+    "returned": "Zurückgesendet",
+    "returning": "Wird zurückgesendet",
+    "customs": "Zollabfertigung",
+    "exception": "Zustellproblem",
+    "unknown": "Unbekannter Status"
+  },
+  "global_tokens": {
+    "mail_expected": "Post erwartet",
+    "mail_count": "Poststücke",
+    "mail_id": "ID des letzten Poststücks",
+    "mail_title": "Letztes Poststück",
+    "mail_sender": "Absender des letzten Poststücks",
+    "mail_date": "Zustelldatum des letzten Poststücks",
+    "mail_unread": "Letztes Poststück ungelesen",
+    "package_count": "Pakete unterwegs",
+    "package_id": "ID des aktuellen Pakets",
+    "package_sender": "Paketabsender",
+    "package_receiver": "Paketempfänger",
+    "package_title": "Paket",
+    "package_barcode": "Paket-Barcode",
+    "package_status": "Paketstatus",
+    "package_status_raw": "Offizieller PostNL-Status",
+    "package_status_code": "Offizieller PostNL-Statuscode",
+    "package_status_event": "Letztes PostNL-Statusereignis",
+    "package_status_event_time": "Zeitpunkt des letzten PostNL-Status",
+    "package_delivery_date": "Zustelldatum des Pakets",
+    "package_delivery_window": "Zustellfenster des Pakets",
+    "package_delivery_window_from": "Zustellfenster des Pakets ab",
+    "package_delivery_window_to": "Zustellfenster des Pakets bis",
+    "package_delivery_window_type": "Art des Zustellfensters",
+    "package_details_url": "Sendungsverfolgungs-URL des Pakets",
+    "package_shipment_type": "Sendungsart des Pakets",
+    "package_delivery_address_type": "Art der Zustelladresse des Pakets",
+    "package_direction": "Richtung des Pakets",
+    "package_created_at": "Paket erstellt am",
+    "package_delivered": "Paket zugestellt",
+    "package_shared_from": "Paket geteilt über",
+    "package_source_account_id": "Quellkonto-ID des Pakets",
+    "package_tracking": "Sendungsnummer des Pakets",
+    "package_weight": "Paketgewicht",
+    "package_weight_kg": "Paketgewicht (kg)",
+    "package_dimensions": "Paketmaße",
+    "package_dimension_length": "Paketlänge (cm)",
+    "package_dimension_width": "Paketbreite (cm)",
+    "package_dimension_height": "Pakethöhe (cm)",
+    "package_status_history": "Vollständiger Paketstatusverlauf",
+    "package_observation_code": "PostNL-Beobachtungscode",
+    "package_canonical_status": "Standard-Paketstatus",
+    "package_pickup": "Zustellung an PostNL-Punkt",
+    "package_pickup_point": "PostNL-Punkt",
+    "next_delivery": "Nächste Zustellung",
+    "connection_status": "PostNL-Verbindungsstatus",
+    "last_update": "Letzte PostNL-Aktualisierung",
+    "old_status": "Vorheriger Paketstatus",
+    "last_error": "Letzter PostNL-Fehler",
+    "last_trigger": "Letzter PostNL-Auslöser",
+    "last_trigger_time": "Zeitpunkt des letzten PostNL-Auslösers",
+    "package_image": "Paketbild",
+    "mail_image": "Scan des letzten Poststücks"
+  }
+}

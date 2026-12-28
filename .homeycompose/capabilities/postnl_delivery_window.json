@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Delivery window",
-    "nl": "Bezorgvenster"
+    "nl": "Bezorgvenster",
+    "de": "Zustellfenster",
+    "fr": "Créneau de livraison",
+    "it": "Fascia di consegna",
+    "sv": "Leveransfönster",
+    "no": "Leveringsvindu",
+    "es": "Franja de entrega",
+    "da": "Leveringsvindue",
+    "ru": "Интервал доставки",
+    "pl": "Okno doręczenia",
+    "ko": "배송 시간대",
+    "ar": "نافذة التوصيل"
   },
   "getable": true,
   "setable": false,

@@ -2,7 +2,18 @@
   "type": "boolean",
   "title": {
     "en": "PostNL Point delivery",
-    "nl": "Bezorging bij PostNL-punt"
+    "nl": "Bezorging bij PostNL-punt",
+    "de": "Zustellung an PostNL-Punkt",
+    "fr": "Livraison en point PostNL",
+    "it": "Consegna al punto PostNL",
+    "sv": "Leverans till PostNL-ombud",
+    "no": "Levering til PostNL-punkt",
+    "es": "Entrega en punto PostNL",
+    "da": "Levering til PostNL-udleveringssted",
+    "ru": "Доставка в пункт PostNL",
+    "pl": "Dostawa do punktu PostNL",
+    "ko": "PostNL 거점 배송",
+    "ar": "التوصيل إلى نقطة PostNL"
   },
   "getable": true,
   "setable": false,

@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL غير متصل.",
+    "enter_credentials": "أدخل بريدك الإلكتروني وكلمة المرور الخاصة بـ PostNL.",
+    "login_rejected": "لم تقبل PostNL بيانات تسجيل الدخول هذه.",
+    "login_changed": "استجابت صفحة تسجيل الدخول في PostNL بشكل غير متوقع. حاول مرة أخرى لاحقًا.",
+    "login_failed": "فشل تسجيل الدخول إلى PostNL.",
+    "login_expired": "انتهت صلاحية تسجيل دخولك إلى PostNL. استخدم «إصلاح» على جهاز PostNL الخاص بي لتسجيل الدخول مجددًا.",
+    "too_many_redirects": "علق تسجيل الدخول إلى PostNL في حلقة إعادة توجيه. حاول مرة أخرى.",
+    "invalid_response": "أعادت PostNL استجابة غير صالحة.",
+    "image_too_large": "مسح البريد كبير جدًا.",
+    "mail_unavailable": "بريدي غير متاح مؤقتًا."
+  },
+  "device": {
+    "name": "PostNL الخاص بي"
+  },
+  "pair": {
+    "title": "ربط حساب PostNL",
+    "subtitle": "سجّل الدخول مباشرةً بنفس البيانات التي تستخدمها على jouw.postnl.nl.",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "connect": "ربط",
+    "hint": "تُستخدم كلمة المرور فقط لتسجيل الدخول إلى PostNL. بعد ذلك يحتفظ Homey بالرموز المميزة التي تم الحصول عليها، وليس بكلمة المرور.",
+    "missing": "أدخل بريدك الإلكتروني وكلمة المرور.",
+    "language_marker": "ar"
+  },
+  "repair": {
+    "title": "إعادة ربط PostNL",
+    "subtitle": "سجّل الدخول مجددًا بنفس البيانات التي تستخدمها على jouw.postnl.nl.",
+    "connect": "إعادة الربط"
+  },
+  "settings": {
+    "heading": "تتم إدارة الحسابات لكل جهاز على حدة.",
+    "add": "أضف حساب PostNL آخر عبر إضافة جهاز ← PostNL.",
+    "repair": "إذا انتهت صلاحية حساب، فاستخدم «إصلاح» على جهاز PostNL الخاص بي المعني."
+  },
+  "more_apps": {
+    "section": "اكتشف",
+    "title": "المزيد من تطبيقات المطوّر",
+    "subtitle": "تطبيقات لأجهزة iPhone وiPad وApple TV وHomey",
+    "action": "عرض",
+    "a11y": "افتح lrvdlinden.app لعرض المزيد من تطبيقات المطوّر"
+  },
+  "status": {
+    "connected": "متصل",
+    "not_connected": "غير متصل"
+  },
+  "camera": {
+    "my_delivery": "توصيلتي",
+    "latest_mail": "آخر مراسلة"
+  },
+  "shipment": {
+    "parcel": "طرد"
+  },
+  "headline": {
+    "today": "اليوم بين __from__ و__to__",
+    "tomorrow": "غدًا بين __from__ و__to__",
+    "date": "__date__ بين __from__ و__to__",
+    "on_the_way": "الطرد في الطريق"
+  },
+  "image": {
+    "no_parcel": "لا يوجد طرد في الطريق حاليًا"
+  },
+  "package_status": {
+    "delivered": "تم التوصيل",
+    "transit": "قيد النقل",
+    "out": "خرج للتوصيل",
+    "announced": "تم الإعلان",
+    "accepted": "قبلها الناقل",
+    "picked": "تم الاستلام",
+    "ready": "جاهز للاستلام",
+    "attempt": "تمت محاولة التوصيل",
+    "delayed": "متأخر",
+    "cancelled": "ملغى",
+    "returned": "تمت الإعادة",
+    "returning": "قيد الإرجاع",
+    "customs": "التخليص الجمركي",
+    "exception": "مشكلة في التوصيل",
+    "unknown": "حالة غير معروفة"
+  },
+  "global_tokens": {
+    "mail_expected": "بريد متوقع",
+    "mail_count": "المراسلات",
+    "mail_id": "معرّف آخر مراسلة",
+    "mail_title": "آخر مراسلة",
+    "mail_sender": "مرسل آخر مراسلة",
+    "mail_date": "تاريخ توصيل آخر مراسلة",
+    "mail_unread": "آخر مراسلة غير مقروءة",
+    "package_count": "طرود في الطريق",
+    "package_id": "معرّف الطرد الحالي",
+    "package_sender": "مرسل الطرد",
+    "package_receiver": "مستلم الطرد",
+    "package_title": "الطرد",
+    "package_barcode": "الرمز الشريطي للطرد",
+    "package_status": "حالة الطرد",
+    "package_status_raw": "حالة PostNL الرسمية",
+    "package_status_code": "رمز حالة PostNL الرسمي",
+    "package_status_event": "آخر حدث لحالة PostNL",
+    "package_status_event_time": "وقت آخر حالة من PostNL",
+    "package_delivery_date": "تاريخ توصيل الطرد",
+    "package_delivery_window": "نافذة توصيل الطرد",
+    "package_delivery_window_from": "بداية نافذة توصيل الطرد",
+    "package_delivery_window_to": "نهاية نافذة توصيل الطرد",
+    "package_delivery_window_type": "نوع نافذة توصيل الطرد",
+    "package_details_url": "رابط تتبع الطرد",
+    "package_shipment_type": "نوع شحنة الطرد",
+    "package_delivery_address_type": "نوع عنوان توصيل الطرد",
+    "package_direction": "اتجاه الطرد",
+    "package_created_at": "تاريخ إنشاء الطرد",
+    "package_delivered": "تم توصيل الطرد",
+    "package_shared_from": "تمت مشاركة الطرد من",
+    "package_source_account_id": "معرّف الحساب المصدر للطرد",
+    "package_tracking": "رقم تتبع الطرد",
+    "package_weight": "وزن الطرد",
+    "package_weight_kg": "وزن الطرد (كغ)",
+    "package_dimensions": "أبعاد الطرد",
+    "package_dimension_length": "طول الطرد (سم)",
+    "package_dimension_width": "عرض الطرد (سم)",
+    "package_dimension_height": "ارتفاع الطرد (سم)",
+    "package_status_history": "سجل حالات الطرد الكامل",
+    "package_observation_code": "رمز رصد PostNL",
+    "package_canonical_status": "الحالة الموحّدة للطرد",
+    "package_pickup": "التوصيل إلى نقطة PostNL",
+    "package_pickup_point": "نقطة PostNL",
+    "next_delivery": "التوصيل التالي",
+    "connection_status": "حالة الاتصال بـ PostNL",
+    "last_update": "آخر تحديث من PostNL",
+    "old_status": "حالة الطرد السابقة",
+    "last_error": "آخر خطأ من PostNL",
+    "last_trigger": "آخر مشغّل من PostNL",
+    "last_trigger_time": "وقت آخر مشغّل من PostNL",
+    "package_image": "صورة الطرد",
+    "mail_image": "مسح آخر مراسلة"
+  }
+}

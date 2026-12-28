@@ -1,1 +1,62 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="/homey.js" data-origin="settings"></script><style>.brand{display:flex;justify-content:center;margin:12px 0 24px}.brand img{width:92px;height:92px}.info{padding:14px;border-radius:12px;background:var(--homey-color-mono-050,#f3f3f3);line-height:1.55}</style></head><body><div class="brand"><img src="../assets/icon.svg" alt="PostNL"></div><div id="content" class="info"></div><script>function onHomeyReady(Homey){const nl=Homey.__('pair.language_marker')==='nl';content.innerHTML=nl?'<strong>Accounts worden per apparaat beheerd.</strong><br><br>Voeg een nieuw PostNL-account toe via <em>Apparaat toevoegen → PostNL</em>. Is een account verlopen, gebruik dan <em>Repareren</em> bij het betreffende Mijn PostNL-apparaat.':'<strong>Accounts are managed per device.</strong><br><br>Add another PostNL account through <em>Add Device → PostNL</em>. If an account expires, use <em>Repair</em> on the affected My PostNL device.';Homey.ready();}</script></body></html>
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="/homey.js" data-origin="settings"></script>
+<style>
+:root{--lr-accent:#2747E8;--lr-ink:#121726;--lr-muted:#5D6578;--lr-surface:#FFFFFF;--lr-line:#DDE2EC;--lr-logo:#121726}
+@media (prefers-color-scheme:dark){:root{--lr-accent:#8A9DFF;--lr-ink:#E9ECF4;--lr-muted:#98A0B3;--lr-surface:#161B27;--lr-line:#262D3D;--lr-logo:#0B0F18}}
+body{margin:0;padding:0 2px 24px}
+.brand{display:flex;justify-content:center;margin:12px 0 24px}
+.brand img{width:92px;height:92px}
+.info{padding:14px;border-radius:12px;background:var(--homey-color-mono-050,#f3f3f3);line-height:1.55}
+.info p{margin:0}.info p+p{margin-top:10px}
+.section{margin:28px 4px 10px;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--lr-muted)}
+.more-apps{display:flex;flex-direction:column;gap:12px;width:100%;box-sizing:border-box;padding:16px;border:1px solid var(--lr-line);border-radius:22px;background:var(--lr-surface);color:var(--lr-ink);text-align:start;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.more-apps:focus-visible{outline:3px solid var(--lr-accent);outline-offset:3px}
+.row{display:flex;align-items:center;gap:14px}
+.logo{position:relative;flex:0 0 auto;width:52px;height:52px;border-radius:14px;background:var(--lr-logo);display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.logo i{position:absolute;inset-inline-end:8px;bottom:8px;width:8px;height:8px;border-radius:50%;background:#2747E8}
+.text{flex:1 1 auto;min-width:0}
+.title{display:block;font-size:16px;font-weight:700;line-height:1.25}
+.subtitle{display:block;margin-top:3px;font-size:13px;color:var(--lr-muted);line-height:1.35}
+.action{flex:0 0 auto;padding:7px 14px;border-radius:999px;background:var(--lr-accent);color:#fff;font-size:13px;font-weight:700}
+@media (prefers-color-scheme:dark){.action{color:#0B0F18}}
+.site{font-size:12px;color:var(--lr-muted)}
+</style>
+</head>
+<body>
+<div class="brand"><img src="../assets/icon.svg" alt="PostNL"></div>
+<div id="content" class="info"><p><strong id="heading"></strong></p><p id="add"></p><p id="repair"></p></div>
+<div class="section" id="moreSection"></div>
+<button type="button" class="more-apps" id="moreApps">
+  <span class="row">
+    <span class="logo" aria-hidden="true">LR<i></i></span>
+    <span class="text"><span class="title" id="moreTitle"></span><span class="subtitle" id="moreSubtitle"></span></span>
+    <span class="action" id="moreAction" aria-hidden="true"></span>
+  </span>
+  <span class="site" aria-hidden="true">lrvdlinden.app</span>
+</button>
+<script>
+function onHomeyReady(Homey) {
+  const t = (key, fallback) => { try { const v = Homey.__(key); return v && v !== key ? v : fallback; } catch (_) { return fallback; } };
+  const lang = t('pair.language_marker', 'en');
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  const set = (id, key, fallback) => { document.getElementById(id).textContent = t(key, fallback); };
+  set('heading', 'settings.heading', 'Accounts are managed per device.');
+  set('add', 'settings.add', 'Add another PostNL account through Add device → PostNL.');
+  set('repair', 'settings.repair', 'If an account expires, use Repair on the affected My PostNL device.');
+  set('moreSection', 'more_apps.section', 'Discover');
+  set('moreTitle', 'more_apps.title', 'More apps from the developer');
+  set('moreSubtitle', 'more_apps.subtitle', 'Apps for iPhone, iPad, Apple TV and Homey');
+  set('moreAction', 'more_apps.action', 'View');
+  const card = document.getElementById('moreApps');
+  card.setAttribute('aria-label', t('more_apps.a11y', 'Open lrvdlinden.app to see more apps from the developer'));
+  card.addEventListener('click', () => Homey.openURL('https://lrvdlinden.app'));
+  Homey.ready();
+}
+</script>
+</body>
+</html>

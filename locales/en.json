@@ -1,14 +1,65 @@
 {
   "errors": {
-    "not_authenticated": "PostNL is not connected."
+    "not_authenticated": "PostNL is not connected.",
+    "enter_credentials": "Enter your PostNL email address and password.",
+    "login_rejected": "PostNL did not accept these login details.",
+    "login_changed": "The PostNL sign-in page responded unexpectedly. Please try again later.",
+    "login_failed": "Signing in to PostNL failed.",
+    "login_expired": "Your PostNL sign-in has expired. Use Repair on the My PostNL device to sign in again.",
+    "too_many_redirects": "PostNL sign-in got stuck in a redirect loop. Please try again.",
+    "invalid_response": "PostNL returned an invalid response.",
+    "image_too_large": "The mail scan is too large.",
+    "mail_unavailable": "My Post is temporarily unavailable."
   },
   "device": {
     "name": "My PostNL"
   },
   "pair": {
-    "title": "Add My PostNL",
-    "subtitle": "Connect each device to one PostNL account.",
+    "title": "Connect PostNL account",
+    "subtitle": "Sign in directly with the same details you use on jouw.postnl.nl.",
+    "email": "Email address",
+    "password": "Password",
+    "connect": "Connect",
+    "hint": "Your password is only used to sign in to PostNL. Homey then stores the resulting tokens, not your password.",
+    "missing": "Enter your email address and password.",
     "language_marker": "en"
+  },
+  "repair": {
+    "title": "Reconnect PostNL",
+    "subtitle": "Sign in again with the same details you use on jouw.postnl.nl.",
+    "connect": "Reconnect"
+  },
+  "settings": {
+    "heading": "Accounts are managed per device.",
+    "add": "Add another PostNL account through Add device → PostNL.",
+    "repair": "If an account expires, use Repair on the affected My PostNL device."
+  },
+  "more_apps": {
+    "section": "Discover",
+    "title": "More apps from the developer",
+    "subtitle": "Apps for iPhone, iPad, Apple TV and Homey",
+    "action": "View",
+    "a11y": "Open lrvdlinden.app to see more apps from the developer"
+  },
+  "status": {
+    "connected": "Connected",
+    "not_connected": "Not connected"
+  },
+  "camera": {
+    "my_delivery": "My Delivery",
+    "latest_mail": "Latest mail item"
+  },
+  "shipment": {
+    "parcel": "Parcel"
+  },
+  "headline": {
+    "today": "Today between __from__ and __to__",
+    "tomorrow": "Tomorrow between __from__ and __to__",
+    "date": "__date__ between __from__ and __to__",
+    "on_the_way": "Parcel on the way"
+  },
+  "image": {
+    "no_parcel": "There is currently no parcel on the way"
   },
   "package_status": {
     "delivered": "Delivered",
@@ -26,5 +77,59 @@
     "customs": "Customs processing",
     "exception": "Delivery issue",
     "unknown": "Unknown status"
+  },
+  "global_tokens": {
+    "mail_expected": "Mail expected",
+    "mail_count": "Mail items",
+    "mail_id": "Latest mail item ID",
+    "mail_title": "Latest mail item",
+    "mail_sender": "Latest mail sender",
+    "mail_date": "Latest mail delivery date",
+    "mail_unread": "Latest mail unread",
+    "package_count": "Parcels underway",
+    "package_id": "Current parcel ID",
+    "package_sender": "Parcel sender",
+    "package_receiver": "Parcel receiver",
+    "package_title": "Parcel",
+    "package_barcode": "Parcel barcode",
+    "package_status": "Parcel status",
+    "package_status_raw": "Official PostNL status",
+    "package_status_code": "Official PostNL status code",
+    "package_status_event": "Latest PostNL status event",
+    "package_status_event_time": "Latest PostNL status time",
+    "package_delivery_date": "Parcel delivery date",
+    "package_delivery_window": "Parcel delivery window",
+    "package_delivery_window_from": "Parcel delivery window from",
+    "package_delivery_window_to": "Parcel delivery window to",
+    "package_delivery_window_type": "Parcel delivery window type",
+    "package_details_url": "Parcel tracking URL",
+    "package_shipment_type": "Parcel shipment type",
+    "package_delivery_address_type": "Parcel delivery address type",
+    "package_direction": "Parcel direction",
+    "package_created_at": "Parcel created at",
+    "package_delivered": "Parcel delivered",
+    "package_shared_from": "Parcel shared from",
+    "package_source_account_id": "Parcel source account ID",
+    "package_tracking": "Parcel tracking number",
+    "package_weight": "Parcel weight",
+    "package_weight_kg": "Parcel weight (kg)",
+    "package_dimensions": "Parcel dimensions",
+    "package_dimension_length": "Parcel length (cm)",
+    "package_dimension_width": "Parcel width (cm)",
+    "package_dimension_height": "Parcel height (cm)",
+    "package_status_history": "Full parcel status history",
+    "package_observation_code": "PostNL observation code",
+    "package_canonical_status": "Canonical parcel status",
+    "package_pickup": "PostNL Point delivery",
+    "package_pickup_point": "PostNL Point",
+    "next_delivery": "Next delivery",
+    "connection_status": "PostNL connection status",
+    "last_update": "Last PostNL update",
+    "old_status": "Previous parcel status",
+    "last_error": "Last PostNL error",
+    "last_trigger": "Last PostNL trigger",
+    "last_trigger_time": "Last PostNL trigger time",
+    "package_image": "Parcel image",
+    "mail_image": "Latest mail scan"
   }
 }

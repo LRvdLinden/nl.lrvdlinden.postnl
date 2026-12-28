@@ -1,7 +1,18 @@
 {
   "name": {
     "en": "My Post",
-    "nl": "Mijn Post"
+    "nl": "Mijn Post",
+    "de": "Meine Post",
+    "fr": "Mon courrier",
+    "it": "La mia posta",
+    "sv": "Min post",
+    "no": "Min post",
+    "es": "Mi correo",
+    "da": "Min post",
+    "ru": "Моя почта",
+    "pl": "Moja poczta",
+    "ko": "내 우편물",
+    "ar": "بريدي"
   },
   "height": 250,
   "api": {

@@ -26,30 +26,27 @@
     .modal button{position:absolute;top:14px;right:14px;width:36px;height:36px;border:0;border-radius:50%;background:#1d1d1fd9;color:#fff;font-size:24px;cursor:pointer}
     @media(max-width:350px){header{padding-inline:14px}.mail{flex-basis:132px}.date{font-size:14px;padding-inline:10px}}
     @media(prefers-color-scheme:dark){html,body{color:#f3f3f4}.card{background:#2d2d2f;box-shadow:none}header{border-color:#3b3b3d;background:#29292b}h1{color:#aaa9ad}.scan{background:#1d1d1f}.date{background:#57575a;color:#fff}.state{color:#aaa9ad}}
-  </style>
+  [dir=rtl] h1{margin:0 auto 0 0}</style>
 </head>
 <body>
   <main class="card">
     <header><img class="app-icon" src="icon.svg" alt="PostNL"><h1 id="title">Mijn Post</h1></header>
     <section id="content"><div class="state">Post ophalen…</div></section>
   </main>
-  <div id="modal" class="modal" role="dialog" aria-modal="true"><button id="close" type="button" aria-label="Sluiten">×</button><img id="modalImage" alt="Poststuk"></div>
+  <div id="modal" class="modal" role="dialog" aria-modal="true"><button id="close" type="button" aria-label="Sluiten">×</button><img id="modalImage" alt=""></div>
   <script>
     const content=document.getElementById('content');
     const title=document.getElementById('title');
     const modal=document.getElementById('modal');
     const modalImage=document.getElementById('modalImage');
-    const words={
-      nl:{title:'Mijn Post',loading:'Post ophalen…',empty:'Er wordt momenteel geen post verwacht.',login:'Koppel eerst je PostNL-account.',unavailable:'Mijn Post is tijdelijk niet beschikbaar.'},
-      en:{title:'My Post',loading:'Loading mail…',empty:'No mail is currently expected.',login:'Connect your PostNL account first.',unavailable:'My Post is temporarily unavailable.'}
-    };
-    function langOf(v){return String(v||'nl').toLowerCase().split('-')[0]==='nl'?'nl':'en'}
-    function dateLabel(value,lang,timeZone){const d=new Date(value);if(Number.isNaN(d.getTime()))return '—';const parts=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'numeric',timeZone}).formatToParts(d);const day=parts.find(p=>p.type==='day')?.value||String(d.getDate());const month=Number(parts.find(p=>p.type==='month')?.value||d.getMonth()+1)-1;const months=lang==='nl'?['jan','feb','mrt','apr','mei','jun','jul','aug','sept','okt','nov','dec']:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return `${day} ${months[month]||''}`.trim()}
-    function openImage(src,alt){if(!src)return;modalImage.src=src;modalImage.alt=alt||'Poststuk';modal.classList.add('open')}
+    const words={"en":{"title":"My Post","loading":"Loading mail…","empty":"No mail is currently expected.","login":"Connect your PostNL account first.","unavailable":"My Post is temporarily unavailable.","close":"Close"},"nl":{"title":"Mijn Post","loading":"Post ophalen…","empty":"Er wordt momenteel geen post verwacht.","login":"Koppel eerst je PostNL-account.","unavailable":"Mijn Post is tijdelijk niet beschikbaar.","close":"Sluiten"},"de":{"title":"Meine Post","loading":"Post wird geladen…","empty":"Derzeit wird keine Post erwartet.","login":"Verbinde zuerst dein PostNL-Konto.","unavailable":"Meine Post ist vorübergehend nicht verfügbar.","close":"Schließen"},"fr":{"title":"Mon courrier","loading":"Chargement du courrier…","empty":"Aucun courrier n’est attendu pour le moment.","login":"Connectez d’abord votre compte PostNL.","unavailable":"Mon courrier est temporairement indisponible.","close":"Fermer"},"it":{"title":"La mia posta","loading":"Caricamento della posta…","empty":"Al momento non è prevista posta.","login":"Collega prima il tuo account PostNL.","unavailable":"La mia posta è temporaneamente non disponibile.","close":"Chiudi"},"sv":{"title":"Min post","loading":"Hämtar post…","empty":"Ingen post väntas just nu.","login":"Anslut ditt PostNL-konto först.","unavailable":"Min post är tillfälligt otillgänglig.","close":"Stäng"},"no":{"title":"Min post","loading":"Henter post…","empty":"Ingen post er ventet akkurat nå.","login":"Koble til PostNL-kontoen din først.","unavailable":"Min post er midlertidig utilgjengelig.","close":"Lukk"},"es":{"title":"Mi correo","loading":"Cargando correo…","empty":"Ahora mismo no se espera correo.","login":"Conecta primero tu cuenta de PostNL.","unavailable":"Mi correo no está disponible temporalmente.","close":"Cerrar"},"da":{"title":"Min post","loading":"Henter post…","empty":"Der forventes ingen post lige nu.","login":"Forbind din PostNL-konto først.","unavailable":"Min post er midlertidigt utilgængelig.","close":"Luk"},"ru":{"title":"Моя почта","loading":"Загрузка почты…","empty":"Сейчас почта не ожидается.","login":"Сначала подключите аккаунт PostNL.","unavailable":"«Моя почта» временно недоступна.","close":"Закрыть"},"pl":{"title":"Moja poczta","loading":"Wczytywanie poczty…","empty":"Obecnie nie jest spodziewana żadna poczta.","login":"Najpierw połącz konto PostNL.","unavailable":"Moja poczta jest chwilowo niedostępna.","close":"Zamknij"},"ko":{"title":"내 우편물","loading":"우편물을 불러오는 중…","empty":"현재 도착 예정인 우편물이 없습니다.","login":"먼저 PostNL 계정을 연결하세요.","unavailable":"내 우편물을 일시적으로 사용할 수 없습니다.","close":"닫기"},"ar":{"title":"بريدي","loading":"جارٍ تحميل البريد…","empty":"لا يوجد بريد متوقع حاليًا.","login":"اربط حساب PostNL أولًا.","unavailable":"بريدي غير متاح مؤقتًا.","close":"إغلاق"}};const LANGS=['en','nl','de','fr','it','sv','no','es','da','ru','pl','ko','ar'];const LOCALES={en:'en-GB',nl:'nl-NL',de:'de-DE',fr:'fr-FR',it:'it-IT',sv:'sv-SE',no:'nb-NO',es:'es-ES',da:'da-DK',ru:'ru-RU',pl:'pl-PL',ko:'ko-KR',ar:'ar'};function L(v){const c=String(v||(navigator.language||'en')).toLowerCase().split('-')[0];return LANGS.includes(c)?c:(c==='nb'||c==='nn'?'no':'en')}function applyDir(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr'}(function(){try{const l=L(),d=words[l];applyDir(l);const ti=document.getElementById('title');if(ti)ti.textContent=d.title;const st=document.querySelector('.state');if(st&&d.loading)st.textContent=d.loading;document.querySelectorAll('[aria-label]').forEach(n=>{if(d.close&&/sluiten|close/i.test(n.getAttribute('aria-label')))n.setAttribute('aria-label',d.close)})}catch(_){}})();
+    function langOf(v){return L(v)}
+    function dateLabel(value,lang,timeZone){const d=new Date(value);if(Number.isNaN(d.getTime()))return '—';try{return new Intl.DateTimeFormat(LOCALES[lang]||'en-GB',{day:'numeric',month:'short',timeZone}).format(d)}catch(_){return d.toLocaleDateString()}}
+    function openImage(src,alt){if(!src)return;modalImage.src=src;modalImage.alt=alt||'';modal.classList.add('open')}
     function closeImage(){modal.classList.remove('open');modalImage.removeAttribute('src')}
     document.getElementById('close').onclick=closeImage;modal.onclick=e=>{if(e.target===modal)closeImage()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeImage()});
     function render(data){
-      const lang=langOf(data.locale),t=words[lang];title.textContent=t.title;
+      const lang=langOf(data.locale),t=words[lang];applyDir(lang);title.textContent=t.title;
       if(!data.authenticated){content.innerHTML=`<div class="state">${t.login}</div>`;return}
       if(!data.letters?.length){const msg=data.mailApiStatus==='temporarily_unavailable'?t.unavailable:t.empty;content.innerHTML=`<div class="state${data.mailApiStatus==='temporarily_unavailable'?' error':''}">${msg}</div>`;return}
       const track=document.createElement('div');track.className='track';
@@ -67,7 +64,7 @@
     }
     let refreshTimer=null,syncBusy=false;
     function deviceId(){return (Homey.getDeviceIds()||[])[0]||''}
-    async function load(showLoading=false){if(showLoading)content.innerHTML=`<div class="state">${words.nl.loading}</div>`;try{render(await Homey.api('GET','/?deviceId='+encodeURIComponent(deviceId()),{}))}catch(e){content.innerHTML=`<div class="state error">${String(e.message||e)}</div>`}}
+    async function load(showLoading=false){if(showLoading)content.innerHTML=`<div class="state">${words[L()].loading}</div>`;try{render(await Homey.api('GET','/?deviceId='+encodeURIComponent(deviceId()),{}))}catch(e){content.innerHTML=`<div class="state error">${String(e.message||e)}</div>`}}
     async function refreshLive(){if(syncBusy)return;syncBusy=true;try{await Homey.api('POST','/sync',{deviceId:deviceId()});await load(false)}catch(_){ }finally{syncBusy=false}}
     async function onHomeyReady(Homey){await load(true);Homey.ready();refreshLive();if(refreshTimer)clearInterval(refreshTimer);refreshTimer=setInterval(refreshLive,60000)}
   </script>

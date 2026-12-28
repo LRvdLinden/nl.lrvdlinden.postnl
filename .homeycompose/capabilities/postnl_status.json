@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Connection status",
-    "nl": "Verbindingsstatus"
+    "nl": "Verbindingsstatus",
+    "de": "Verbindungsstatus",
+    "fr": "État de la connexion",
+    "it": "Stato della connessione",
+    "sv": "Anslutningsstatus",
+    "no": "Tilkoblingsstatus",
+    "es": "Estado de la conexión",
+    "da": "Forbindelsesstatus",
+    "ru": "Состояние подключения",
+    "pl": "Stan połączenia",
+    "ko": "연결 상태",
+    "ar": "حالة الاتصال"
   },
   "getable": true,
   "setable": false,

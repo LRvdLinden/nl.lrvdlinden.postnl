@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL이 연결되어 있지 않습니다.",
+    "enter_credentials": "PostNL 이메일 주소와 비밀번호를 입력하세요.",
+    "login_rejected": "PostNL에서 로그인 정보를 허용하지 않았습니다.",
+    "login_changed": "PostNL 로그인 페이지가 예상치 못한 응답을 보냈습니다. 나중에 다시 시도하세요.",
+    "login_failed": "PostNL 로그인에 실패했습니다.",
+    "login_expired": "PostNL 로그인이 만료되었습니다. 내 PostNL 기기에서 복구를 사용해 다시 로그인하세요.",
+    "too_many_redirects": "PostNL 로그인이 리디렉션을 반복하고 있습니다. 다시 시도하세요.",
+    "invalid_response": "PostNL에서 잘못된 응답을 보냈습니다.",
+    "image_too_large": "우편물 스캔 이미지가 너무 큽니다.",
+    "mail_unavailable": "내 우편물을 일시적으로 사용할 수 없습니다."
+  },
+  "device": {
+    "name": "내 PostNL"
+  },
+  "pair": {
+    "title": "PostNL 계정 연결",
+    "subtitle": "jouw.postnl.nl에서 사용하는 정보로 바로 로그인하세요.",
+    "email": "이메일 주소",
+    "password": "비밀번호",
+    "connect": "연결",
+    "hint": "비밀번호는 PostNL 로그인에만 사용됩니다. 이후 Homey는 비밀번호가 아니라 발급된 토큰만 저장합니다.",
+    "missing": "이메일 주소와 비밀번호를 입력하세요.",
+    "language_marker": "ko"
+  },
+  "repair": {
+    "title": "PostNL 다시 연결",
+    "subtitle": "jouw.postnl.nl에서 사용하는 정보로 다시 로그인하세요.",
+    "connect": "다시 연결"
+  },
+  "settings": {
+    "heading": "계정은 기기별로 관리됩니다.",
+    "add": "기기 추가 → PostNL에서 다른 PostNL 계정을 추가하세요.",
+    "repair": "계정이 만료되면 해당 내 PostNL 기기에서 복구를 사용하세요."
+  },
+  "more_apps": {
+    "section": "둘러보기",
+    "title": "개발자의 다른 앱",
+    "subtitle": "iPhone, iPad, Apple TV 및 Homey용 앱",
+    "action": "보기",
+    "a11y": "lrvdlinden.app을 열어 개발자의 다른 앱 보기"
+  },
+  "status": {
+    "connected": "연결됨",
+    "not_connected": "연결되지 않음"
+  },
+  "camera": {
+    "my_delivery": "내 배송",
+    "latest_mail": "최근 우편물"
+  },
+  "shipment": {
+    "parcel": "소포"
+  },
+  "headline": {
+    "today": "오늘 __from__~__to__",
+    "tomorrow": "내일 __from__~__to__",
+    "date": "__date__ __from__~__to__",
+    "on_the_way": "소포 배송 중"
+  },
+  "image": {
+    "no_parcel": "현재 배송 중인 소포가 없습니다"
+  },
+  "package_status": {
+    "delivered": "배송 완료",
+    "transit": "배송 중",
+    "out": "배송 출발",
+    "announced": "접수됨",
+    "accepted": "운송사 접수",
+    "picked": "픽업 완료",
+    "ready": "수령 준비 완료",
+    "attempt": "배송 시도됨",
+    "delayed": "지연됨",
+    "cancelled": "취소됨",
+    "returned": "반송 완료",
+    "returning": "반송 중",
+    "customs": "통관 처리 중",
+    "exception": "배송 문제",
+    "unknown": "알 수 없는 상태"
+  },
+  "global_tokens": {
+    "mail_expected": "우편물 예정",
+    "mail_count": "우편물",
+    "mail_id": "최근 우편물 ID",
+    "mail_title": "최근 우편물",
+    "mail_sender": "최근 우편물 발송인",
+    "mail_date": "최근 우편물 배송일",
+    "mail_unread": "최근 우편물 읽지 않음",
+    "package_count": "배송 중인 소포",
+    "package_id": "현재 소포 ID",
+    "package_sender": "소포 발송인",
+    "package_receiver": "소포 수령인",
+    "package_title": "소포",
+    "package_barcode": "소포 바코드",
+    "package_status": "소포 상태",
+    "package_status_raw": "PostNL 공식 상태",
+    "package_status_code": "PostNL 공식 상태 코드",
+    "package_status_event": "최근 PostNL 상태 이벤트",
+    "package_status_event_time": "최근 PostNL 상태 시각",
+    "package_delivery_date": "소포 배송일",
+    "package_delivery_window": "소포 배송 시간대",
+    "package_delivery_window_from": "소포 배송 시간대 시작",
+    "package_delivery_window_to": "소포 배송 시간대 종료",
+    "package_delivery_window_type": "소포 배송 시간대 유형",
+    "package_details_url": "소포 배송 조회 URL",
+    "package_shipment_type": "소포 배송 유형",
+    "package_delivery_address_type": "소포 배송 주소 유형",
+    "package_direction": "소포 방향",
+    "package_created_at": "소포 생성 시각",
+    "package_delivered": "소포 배송 완료",
+    "package_shared_from": "소포 공유 출처",
+    "package_source_account_id": "소포 원본 계정 ID",
+    "package_tracking": "소포 운송장 번호",
+    "package_weight": "소포 무게",
+    "package_weight_kg": "소포 무게(kg)",
+    "package_dimensions": "소포 크기",
+    "package_dimension_length": "소포 길이(cm)",
+    "package_dimension_width": "소포 너비(cm)",
+    "package_dimension_height": "소포 높이(cm)",
+    "package_status_history": "소포 전체 상태 기록",
+    "package_observation_code": "PostNL 관측 코드",
+    "package_canonical_status": "표준 소포 상태",
+    "package_pickup": "PostNL 거점 배송",
+    "package_pickup_point": "PostNL 거점",
+    "next_delivery": "다음 배송",
+    "connection_status": "PostNL 연결 상태",
+    "last_update": "최근 PostNL 업데이트",
+    "old_status": "이전 소포 상태",
+    "last_error": "최근 PostNL 오류",
+    "last_trigger": "최근 PostNL 트리거",
+    "last_trigger_time": "최근 PostNL 트리거 시각",
+    "package_image": "소포 이미지",
+    "mail_image": "최근 우편물 스캔"
+  }
+}

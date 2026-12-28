@@ -2,7 +2,18 @@
   "type": "number",
   "title": {
     "en": "Parcel weight (kg)",
-    "nl": "Gewicht pakket (kg)"
+    "nl": "Gewicht pakket (kg)",
+    "de": "Paketgewicht (kg)",
+    "fr": "Poids du colis (kg)",
+    "it": "Peso del pacco (kg)",
+    "sv": "Paketvikt (kg)",
+    "no": "Pakkevekt (kg)",
+    "es": "Peso del paquete (kg)",
+    "da": "Pakkevægt (kg)",
+    "ru": "Вес посылки (кг)",
+    "pl": "Waga paczki (kg)",
+    "ko": "소포 무게(kg)",
+    "ar": "وزن الطرد (كغ)"
   },
   "getable": true,
   "setable": false,
@@ -10,7 +21,18 @@
   "icon": "/assets/package.svg",
   "units": {
     "en": "kg",
-    "nl": "kg"
+    "nl": "kg",
+    "de": "kg",
+    "fr": "kg",
+    "it": "kg",
+    "sv": "kg",
+    "no": "kg",
+    "es": "kg",
+    "da": "kg",
+    "ru": "кг",
+    "pl": "kg",
+    "ko": "kg",
+    "ar": "كغ"
   },
   "decimals": 2
 }

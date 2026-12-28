@@ -1,0 +1,3 @@
+Sabe exactamente cuándo va a sonar el timbre. Tus paquetes de PostNL y el correo previsto aparecen en Homey con el remitente, el estado actual y la franja de entrega, para que planifiques el día en torno a la entrega en lugar de esperar en la puerta.
+
+Los Flows reaccionan en cuanto se anuncia un paquete, se conoce una franja de entrega, cambia el estado o se entrega un paquete, y pueden adjuntar a tu notificación la imagen de entrega correspondiente. Los widgets del panel muestran tu correo, tus paquetes recientes, la entrega en camino y el recorrido completo del paquete, y cada cuenta de PostNL tiene su propio dispositivo.

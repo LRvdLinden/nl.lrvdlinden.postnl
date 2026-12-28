@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL er ikke forbundet.",
+    "enter_credentials": "Indtast din e-mailadresse og adgangskode til PostNL.",
+    "login_rejected": "PostNL accepterede ikke loginoplysningerne.",
+    "login_changed": "PostNL’s loginside svarede uventet. Prøv igen senere.",
+    "login_failed": "Login hos PostNL mislykkedes.",
+    "login_expired": "Dit PostNL-login er udløbet. Brug Reparer på enheden Min PostNL for at logge ind igen.",
+    "too_many_redirects": "PostNL-login sad fast i en omdirigeringsløkke. Prøv igen.",
+    "invalid_response": "PostNL returnerede et ugyldigt svar.",
+    "image_too_large": "Postscanningen er for stor.",
+    "mail_unavailable": "Min post er midlertidigt utilgængelig."
+  },
+  "device": {
+    "name": "Min PostNL"
+  },
+  "pair": {
+    "title": "Forbind PostNL-konto",
+    "subtitle": "Log ind direkte med de samme oplysninger som på jouw.postnl.nl.",
+    "email": "E-mailadresse",
+    "password": "Adgangskode",
+    "connect": "Forbind",
+    "hint": "Din adgangskode bruges kun til at logge ind hos PostNL. Homey gemmer derefter de modtagne tokens, ikke din adgangskode.",
+    "missing": "Indtast din e-mailadresse og adgangskode.",
+    "language_marker": "da"
+  },
+  "repair": {
+    "title": "Forbind PostNL igen",
+    "subtitle": "Log ind igen med de samme oplysninger som på jouw.postnl.nl.",
+    "connect": "Forbind igen"
+  },
+  "settings": {
+    "heading": "Konti administreres pr. enhed.",
+    "add": "Tilføj endnu en PostNL-konto via Tilføj enhed → PostNL.",
+    "repair": "Hvis en konto udløber, så brug Reparer på den pågældende Min PostNL-enhed."
+  },
+  "more_apps": {
+    "section": "Opdag",
+    "title": "Flere apps fra udvikleren",
+    "subtitle": "Apps til iPhone, iPad, Apple TV og Homey",
+    "action": "Vis",
+    "a11y": "Åbn lrvdlinden.app for at se flere apps fra udvikleren"
+  },
+  "status": {
+    "connected": "Forbundet",
+    "not_connected": "Ikke forbundet"
+  },
+  "camera": {
+    "my_delivery": "Min levering",
+    "latest_mail": "Seneste postforsendelse"
+  },
+  "shipment": {
+    "parcel": "Pakke"
+  },
+  "headline": {
+    "today": "I dag mellem __from__ og __to__",
+    "tomorrow": "I morgen mellem __from__ og __to__",
+    "date": "__date__ mellem __from__ og __to__",
+    "on_the_way": "Pakke på vej"
+  },
+  "image": {
+    "no_parcel": "Der er ingen pakke på vej lige nu"
+  },
+  "package_status": {
+    "delivered": "Leveret",
+    "transit": "Undervejs",
+    "out": "Ude til levering",
+    "announced": "Varslet",
+    "accepted": "Modtaget af transportøren",
+    "picked": "Afhentet",
+    "ready": "Klar til afhentning",
+    "attempt": "Leveringsforsøg foretaget",
+    "delayed": "Forsinket",
+    "cancelled": "Annulleret",
+    "returned": "Returneret",
+    "returning": "Returneres",
+    "customs": "Toldbehandling",
+    "exception": "Leveringsproblem",
+    "unknown": "Ukendt status"
+  },
+  "global_tokens": {
+    "mail_expected": "Post forventes",
+    "mail_count": "Postforsendelser",
+    "mail_id": "ID for seneste forsendelse",
+    "mail_title": "Seneste postforsendelse",
+    "mail_sender": "Afsender af seneste forsendelse",
+    "mail_date": "Leveringsdato for seneste forsendelse",
+    "mail_unread": "Seneste forsendelse ulæst",
+    "package_count": "Pakker på vej",
+    "package_id": "ID for aktuel pakke",
+    "package_sender": "Afsender af pakken",
+    "package_receiver": "Modtager af pakken",
+    "package_title": "Pakke",
+    "package_barcode": "Pakkens stregkode",
+    "package_status": "Pakkestatus",
+    "package_status_raw": "Officiel PostNL-status",
+    "package_status_code": "Officiel PostNL-statuskode",
+    "package_status_event": "Seneste PostNL-statushændelse",
+    "package_status_event_time": "Tidspunkt for seneste PostNL-status",
+    "package_delivery_date": "Pakkens leveringsdato",
+    "package_delivery_window": "Pakkens leveringsvindue",
+    "package_delivery_window_from": "Pakkens leveringsvindue fra",
+    "package_delivery_window_to": "Pakkens leveringsvindue til",
+    "package_delivery_window_type": "Type af leveringsvindue for pakken",
+    "package_details_url": "Pakkens sporingslink",
+    "package_shipment_type": "Pakkens forsendelsestype",
+    "package_delivery_address_type": "Type af leveringsadresse for pakken",
+    "package_direction": "Pakkens retning",
+    "package_created_at": "Pakke oprettet",
+    "package_delivered": "Pakke leveret",
+    "package_shared_from": "Pakke delt fra",
+    "package_source_account_id": "Pakkens kildekonto-ID",
+    "package_tracking": "Pakkens sporingsnummer",
+    "package_weight": "Pakkevægt",
+    "package_weight_kg": "Pakkevægt (kg)",
+    "package_dimensions": "Pakkemål",
+    "package_dimension_length": "Pakkelængde (cm)",
+    "package_dimension_width": "Pakkebredde (cm)",
+    "package_dimension_height": "Pakkehøjde (cm)",
+    "package_status_history": "Pakkens fulde statushistorik",
+    "package_observation_code": "PostNL-observationskode",
+    "package_canonical_status": "Standardiseret pakkestatus",
+    "package_pickup": "Levering til PostNL-udleveringssted",
+    "package_pickup_point": "PostNL-udleveringssted",
+    "next_delivery": "Næste levering",
+    "connection_status": "PostNL-forbindelsesstatus",
+    "last_update": "Seneste PostNL-opdatering",
+    "old_status": "Forrige pakkestatus",
+    "last_error": "Seneste PostNL-fejl",
+    "last_trigger": "Seneste PostNL-udløser",
+    "last_trigger_time": "Tidspunkt for seneste PostNL-udløser",
+    "package_image": "Pakkebillede",
+    "mail_image": "Scanning af seneste forsendelse"
+  }
+}

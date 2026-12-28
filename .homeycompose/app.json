@@ -1,6 +1,6 @@
 {
   "id": "nl.lrvdlinden.postnl",
-  "version": "1.2.12",
+  "version": "1.3.0",
   "compatibility": ">=12.3.0",
   "sdk": 3,
   "platforms": [
@@ -8,11 +8,33 @@
   ],
   "name": {
     "en": "PostNL",
-    "nl": "PostNL"
+    "nl": "PostNL",
+    "de": "PostNL",
+    "fr": "PostNL",
+    "it": "PostNL",
+    "sv": "PostNL",
+    "no": "PostNL",
+    "es": "PostNL",
+    "da": "PostNL",
+    "ru": "PostNL",
+    "pl": "PostNL",
+    "ko": "PostNL",
+    "ar": "PostNL"
   },
   "description": {
-    "en": "See incoming mail and PostNL parcels in Homey, with widgets and Flow cards.",
-    "nl": "Bekijk verwachte post en PostNL-pakketten in Homey, met widgets en Flow-kaarten."
+    "en": "Track your parcels and incoming mail right from your smart home.",
+    "nl": "Volg je pakketten en verwachte post rechtstreeks vanuit je slimme huis.",
+    "de": "Verfolge Pakete und erwartete Post direkt aus deinem Smart Home.",
+    "fr": "Suivez vos colis et votre courrier attendu depuis votre maison connectée.",
+    "it": "Segui pacchi e posta in arrivo direttamente dalla tua casa smart.",
+    "sv": "Följ dina paket och väntad post direkt från ditt smarta hem.",
+    "no": "Følg pakkene og posten din rett fra smarthjemmet ditt.",
+    "es": "Sigue tus paquetes y el correo previsto desde tu casa inteligente.",
+    "da": "Følg dine pakker og ventet post direkte fra dit smarte hjem.",
+    "ru": "Следите за посылками и ожидаемой почтой прямо из умного дома.",
+    "pl": "Śledź paczki i spodziewaną pocztę prosto ze swojego inteligentnego domu.",
+    "ko": "스마트홈에서 소포와 도착 예정 우편물을 바로 확인하세요.",
+    "ar": "تابع طرودك وبريدك المتوقع مباشرةً من منزلك الذكي."
   },
   "category": [
     "internet"
@@ -22,9 +44,9 @@
     "name": "Léon van der Linden",
     "email": "homey@vdlinden.xyz"
   },
-  "copyright": "Léon van der Linden",
+  "copyright": "Léon van der Linden (homey@vdlinden.xyz)",
   "license": "GPL-3.0-or-later",
-  "homepage": "https://lrvdlinden.gitbook.io/postnl-for-homey",
+  "homepage": "https://lrvdlinden.app",
   "support": "https://community.homey.app/t/app-pro-postnl-for-homey/159674",
   "bugs": {
     "url": "https://community.homey.app/t/app-pro-postnl-for-homey/159674"
@@ -40,7 +62,18 @@
       "id": "mijn-post",
       "name": {
         "en": "My Post",
-        "nl": "Mijn Post"
+        "nl": "Mijn Post",
+        "de": "Meine Post",
+        "fr": "Mon courrier",
+        "it": "La mia posta",
+        "sv": "Min post",
+        "no": "Min post",
+        "es": "Mi correo",
+        "da": "Min post",
+        "ru": "Моя почта",
+        "pl": "Moja poczta",
+        "ko": "내 우편물",
+        "ar": "بريدي"
       },
       "height": 250,
       "api": {
@@ -65,7 +98,18 @@
       "id": "mijn-pakket",
       "name": {
         "en": "My Packages",
-        "nl": "Mijn Pakketten"
+        "nl": "Mijn Pakketten",
+        "de": "Meine Pakete",
+        "fr": "Mes colis",
+        "it": "I miei pacchi",
+        "sv": "Mina paket",
+        "no": "Mine pakker",
+        "es": "Mis paquetes",
+        "da": "Mine pakker",
+        "ru": "Мои посылки",
+        "pl": "Moje paczki",
+        "ko": "내 소포",
+        "ar": "طرودي"
       },
       "height": 360,
       "api": {
@@ -90,7 +134,18 @@
       "id": "pakket-details",
       "name": {
         "en": "My Delivery",
-        "nl": "Mijn Bezorging"
+        "nl": "Mijn Bezorging",
+        "de": "Meine Zustellung",
+        "fr": "Ma livraison",
+        "it": "La mia consegna",
+        "sv": "Min leverans",
+        "no": "Min levering",
+        "es": "Mi entrega",
+        "da": "Min levering",
+        "ru": "Моя доставка",
+        "pl": "Moja dostawa",
+        "ko": "내 배송",
+        "ar": "توصيلتي"
       },
       "height": 360,
       "api": {
@@ -116,55 +171,169 @@
   "tags": {
     "en": [
       "postnl",
-      "post",
-      "mail",
-      "letter",
-      "letters",
-      "mail item",
-      "mail items",
       "parcel",
-      "parcels",
-      "package",
-      "packages",
       "package tracking",
-      "parcel tracking",
-      "delivery",
-      "deliveries",
-      "shipment",
-      "shipments",
-      "tracking",
       "track and trace",
-      "postal service",
-      "postal delivery",
-      "my post",
-      "my delivery",
+      "mail",
+      "letters",
+      "delivery",
+      "delivery window",
       "mailbox",
-      "automation",
-      "my packages"
+      "shipment"
     ],
     "nl": [
       "postnl",
-      "post",
-      "brief",
-      "brieven",
-      "poststuk",
-      "poststukken",
       "pakket",
-      "pakketten",
       "pakket volgen",
-      "pakketten volgen",
-      "bezorging",
-      "bezorgen",
-      "zending",
-      "zendingen",
-      "tracking",
       "track en trace",
-      "postbezorging",
-      "mijn post",
-      "mijn bezorging",
+      "post",
+      "brieven",
+      "bezorging",
+      "bezorgvenster",
       "brievenbus",
-      "automatisering",
-      "mijn pakketten"
+      "zending"
+    ],
+    "de": [
+      "postnl",
+      "paket",
+      "sendungsverfolgung",
+      "paketverfolgung",
+      "post",
+      "briefe",
+      "zustellung",
+      "zustellfenster",
+      "briefkasten",
+      "sendung"
+    ],
+    "fr": [
+      "postnl",
+      "colis",
+      "suivi de colis",
+      "courrier",
+      "lettres",
+      "livraison",
+      "créneau de livraison",
+      "boîte aux lettres",
+      "envoi",
+      "track and trace"
+    ],
+    "it": [
+      "postnl",
+      "pacco",
+      "tracciamento pacchi",
+      "posta",
+      "lettere",
+      "consegna",
+      "fascia di consegna",
+      "cassetta postale",
+      "spedizione",
+      "track and trace"
+    ],
+    "sv": [
+      "postnl",
+      "paket",
+      "paketspårning",
+      "post",
+      "brev",
+      "leverans",
+      "leveransfönster",
+      "brevlåda",
+      "försändelse",
+      "track and trace"
+    ],
+    "no": [
+      "postnl",
+      "pakke",
+      "pakkesporing",
+      "post",
+      "brev",
+      "levering",
+      "leveringsvindu",
+      "postkasse",
+      "sending",
+      "track and trace"
+    ],
+    "es": [
+      "postnl",
+      "paquete",
+      "seguimiento de paquetes",
+      "correo",
+      "cartas",
+      "entrega",
+      "franja de entrega",
+      "buzón",
+      "envío",
+      "track and trace"
+    ],
+    "da": [
+      "postnl",
+      "pakke",
+      "pakkesporing",
+      "post",
+      "breve",
+      "levering",
+      "leveringsvindue",
+      "postkasse",
+      "forsendelse",
+      "track and trace"
+    ],
+    "ru": [
+      "postnl",
+      "посылка",
+      "отслеживание посылок",
+      "почта",
+      "письма",
+      "доставка",
+      "интервал доставки",
+      "почтовый ящик",
+      "отправление",
+      "трекинг"
+    ],
+    "pl": [
+      "postnl",
+      "paczka",
+      "śledzenie paczek",
+      "poczta",
+      "listy",
+      "dostawa",
+      "okno doręczenia",
+      "skrzynka pocztowa",
+      "przesyłka",
+      "track and trace"
+    ],
+    "ko": [
+      "postnl",
+      "소포",
+      "배송 조회",
+      "우편물",
+      "편지",
+      "배송",
+      "배송 시간대",
+      "우편함",
+      "택배",
+      "트래킹"
+    ],
+    "ar": [
+      "postnl",
+      "طرد",
+      "تتبع الطرود",
+      "بريد",
+      "رسائل",
+      "توصيل",
+      "نافذة التوصيل",
+      "صندوق البريد",
+      "شحنة",
+      "تتبع"
     ]
+  },
+  "contributing": {
+    "donate": {
+      "paypal": {
+        "username": "lrvdlinden"
+      },
+      "bunq": {
+        "username": "lrvdlinden"
+      }
+    }
   }
 }

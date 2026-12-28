@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Parcel receiver",
-    "nl": "Ontvanger pakket"
+    "nl": "Ontvanger pakket",
+    "de": "Paketempfänger",
+    "fr": "Destinataire du colis",
+    "it": "Destinatario del pacco",
+    "sv": "Paketmottagare",
+    "no": "Mottaker av pakken",
+    "es": "Destinatario del paquete",
+    "da": "Modtager af pakken",
+    "ru": "Получатель посылки",
+    "pl": "Odbiorca paczki",
+    "ko": "소포 수령인",
+    "ar": "مستلم الطرد"
   },
   "getable": true,
   "setable": false,

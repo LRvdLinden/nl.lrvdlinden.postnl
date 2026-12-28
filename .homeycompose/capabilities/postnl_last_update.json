@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Last update",
-    "nl": "Laatste update"
+    "nl": "Laatste update",
+    "de": "Letzte Aktualisierung",
+    "fr": "Dernière mise à jour",
+    "it": "Ultimo aggiornamento",
+    "sv": "Senast uppdaterad",
+    "no": "Sist oppdatert",
+    "es": "Última actualización",
+    "da": "Senest opdateret",
+    "ru": "Последнее обновление",
+    "pl": "Ostatnia aktualizacja",
+    "ko": "마지막 업데이트",
+    "ar": "آخر تحديث"
   },
   "getable": true,
   "setable": false,

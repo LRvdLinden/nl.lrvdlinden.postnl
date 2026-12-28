@@ -2,7 +2,18 @@
   "type": "string",
   "title": {
     "en": "Status history",
-    "nl": "Statusgeschiedenis"
+    "nl": "Statusgeschiedenis",
+    "de": "Statusverlauf",
+    "fr": "Historique des statuts",
+    "it": "Cronologia degli stati",
+    "sv": "Statushistorik",
+    "no": "Statushistorikk",
+    "es": "Historial de estados",
+    "da": "Statushistorik",
+    "ru": "История статусов",
+    "pl": "Historia statusów",
+    "ko": "상태 기록",
+    "ar": "سجل الحالات"
   },
   "getable": true,
   "setable": false,

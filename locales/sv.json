@@ -1,0 +1,135 @@
+{
+  "errors": {
+    "not_authenticated": "PostNL är inte anslutet.",
+    "enter_credentials": "Ange din e-postadress och ditt lösenord för PostNL.",
+    "login_rejected": "PostNL godkände inte inloggningsuppgifterna.",
+    "login_changed": "PostNL:s inloggningssida svarade oväntat. Försök igen senare.",
+    "login_failed": "Inloggningen på PostNL misslyckades.",
+    "login_expired": "Din PostNL-inloggning har gått ut. Använd Reparera på enheten Mitt PostNL för att logga in igen.",
+    "too_many_redirects": "PostNL-inloggningen fastnade i en omdirigeringsslinga. Försök igen.",
+    "invalid_response": "PostNL returnerade ett ogiltigt svar.",
+    "image_too_large": "Postskanningen är för stor.",
+    "mail_unavailable": "Min post är tillfälligt otillgänglig."
+  },
+  "device": {
+    "name": "Mitt PostNL"
+  },
+  "pair": {
+    "title": "Anslut PostNL-konto",
+    "subtitle": "Logga in direkt med samma uppgifter som på jouw.postnl.nl.",
+    "email": "E-postadress",
+    "password": "Lösenord",
+    "connect": "Anslut",
+    "hint": "Ditt lösenord används bara för att logga in på PostNL. Homey sparar sedan de erhållna token, inte ditt lösenord.",
+    "missing": "Ange din e-postadress och ditt lösenord.",
+    "language_marker": "sv"
+  },
+  "repair": {
+    "title": "Anslut PostNL igen",
+    "subtitle": "Logga in igen med samma uppgifter som på jouw.postnl.nl.",
+    "connect": "Anslut igen"
+  },
+  "settings": {
+    "heading": "Konton hanteras per enhet.",
+    "add": "Lägg till ett till PostNL-konto via Lägg till enhet → PostNL.",
+    "repair": "Om ett konto går ut använder du Reparera på den berörda enheten Mitt PostNL."
+  },
+  "more_apps": {
+    "section": "Upptäck",
+    "title": "Fler appar från utvecklaren",
+    "subtitle": "Appar för iPhone, iPad, Apple TV och Homey",
+    "action": "Visa",
+    "a11y": "Öppna lrvdlinden.app för att se fler appar från utvecklaren"
+  },
+  "status": {
+    "connected": "Ansluten",
+    "not_connected": "Inte ansluten"
+  },
+  "camera": {
+    "my_delivery": "Min leverans",
+    "latest_mail": "Senaste postförsändelse"
+  },
+  "shipment": {
+    "parcel": "Paket"
+  },
+  "headline": {
+    "today": "I dag mellan __from__ och __to__",
+    "tomorrow": "I morgon mellan __from__ och __to__",
+    "date": "__date__ mellan __from__ och __to__",
+    "on_the_way": "Paket på väg"
+  },
+  "image": {
+    "no_parcel": "Inget paket är på väg just nu"
+  },
+  "package_status": {
+    "delivered": "Levererat",
+    "transit": "På väg",
+    "out": "Ute för leverans",
+    "announced": "Aviserat",
+    "accepted": "Mottaget av transportören",
+    "picked": "Upphämtat",
+    "ready": "Redo att hämtas",
+    "attempt": "Leveransförsök gjort",
+    "delayed": "Försenat",
+    "cancelled": "Avbrutet",
+    "returned": "Returnerat",
+    "returning": "Returneras",
+    "customs": "Tullhantering",
+    "exception": "Leveransproblem",
+    "unknown": "Okänd status"
+  },
+  "global_tokens": {
+    "mail_expected": "Post väntas",
+    "mail_count": "Postförsändelser",
+    "mail_id": "ID för senaste försändelse",
+    "mail_title": "Senaste postförsändelse",
+    "mail_sender": "Avsändare av senaste försändelse",
+    "mail_date": "Leveransdatum för senaste försändelse",
+    "mail_unread": "Senaste försändelse oläst",
+    "package_count": "Paket på väg",
+    "package_id": "ID för aktuellt paket",
+    "package_sender": "Paketavsändare",
+    "package_receiver": "Paketmottagare",
+    "package_title": "Paket",
+    "package_barcode": "Paketets streckkod",
+    "package_status": "Paketstatus",
+    "package_status_raw": "Officiell PostNL-status",
+    "package_status_code": "Officiell PostNL-statuskod",
+    "package_status_event": "Senaste PostNL-statushändelse",
+    "package_status_event_time": "Tid för senaste PostNL-status",
+    "package_delivery_date": "Paketets leveransdatum",
+    "package_delivery_window": "Paketets leveransfönster",
+    "package_delivery_window_from": "Paketets leveransfönster från",
+    "package_delivery_window_to": "Paketets leveransfönster till",
+    "package_delivery_window_type": "Typ av leveransfönster för paketet",
+    "package_details_url": "Paketets spårningslänk",
+    "package_shipment_type": "Paketets försändelsetyp",
+    "package_delivery_address_type": "Typ av leveransadress för paketet",
+    "package_direction": "Paketets riktning",
+    "package_created_at": "Paket skapat",
+    "package_delivered": "Paket levererat",
+    "package_shared_from": "Paket delat från",
+    "package_source_account_id": "Paketets källkonto-ID",
+    "package_tracking": "Paketets spårningsnummer",
+    "package_weight": "Paketvikt",
+    "package_weight_kg": "Paketvikt (kg)",
+    "package_dimensions": "Paketmått",
+    "package_dimension_length": "Paketlängd (cm)",
+    "package_dimension_width": "Paketbredd (cm)",
+    "package_dimension_height": "Pakethöjd (cm)",
+    "package_status_history": "Paketets fullständiga statushistorik",
+    "package_observation_code": "PostNL-observationskod",
+    "package_canonical_status": "Standardiserad paketstatus",
+    "package_pickup": "Leverans till PostNL-ombud",
+    "package_pickup_point": "PostNL-ombud",
+    "next_delivery": "Nästa leverans",
+    "connection_status": "PostNL-anslutningsstatus",
+    "last_update": "Senaste PostNL-uppdatering",
+    "old_status": "Föregående paketstatus",
+    "last_error": "Senaste PostNL-fel",
+    "last_trigger": "Senaste PostNL-utlösare",
+    "last_trigger_time": "Tid för senaste PostNL-utlösare",
+    "package_image": "Paketbild",
+    "mail_image": "Skanning av senaste försändelse"
+  }
+}
