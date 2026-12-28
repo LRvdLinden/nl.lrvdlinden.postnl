@@ -9,7 +9,11 @@
     "too_many_redirects": "El inicio de sesión de PostNL se quedó en un bucle de redirecciones. Inténtalo de nuevo.",
     "invalid_response": "PostNL ha devuelto una respuesta no válida.",
     "image_too_large": "El escaneo del correo es demasiado grande.",
-    "mail_unavailable": "Mi correo no está disponible temporalmente."
+    "mail_unavailable": "Mi correo no está disponible temporalmente.",
+    "reauth_required": "PostNL tiene un nuevo sistema de inicio de sesión. Usa Reparar en el dispositivo Mi PostNL para volver a iniciar sesión una vez.",
+    "login_extra_step": "PostNL pide un paso adicional de inicio de sesión. Inicia sesión una vez en jouw.postnl.nl, complétalo y vuelve a intentarlo.",
+    "too_many_attempts": "Demasiados intentos de inicio de sesión. Espera unos minutos y vuelve a intentarlo.",
+    "postnl_unavailable": "PostNL no está disponible temporalmente. La app lo volverá a intentar automáticamente."
   },
   "device": {
     "name": "Mi PostNL"

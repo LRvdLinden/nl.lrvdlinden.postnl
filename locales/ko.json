@@ -9,7 +9,11 @@
     "too_many_redirects": "PostNL 로그인이 리디렉션을 반복하고 있습니다. 다시 시도하세요.",
     "invalid_response": "PostNL에서 잘못된 응답을 보냈습니다.",
     "image_too_large": "우편물 스캔 이미지가 너무 큽니다.",
-    "mail_unavailable": "내 우편물을 일시적으로 사용할 수 없습니다."
+    "mail_unavailable": "내 우편물을 일시적으로 사용할 수 없습니다.",
+    "reauth_required": "PostNL의 로그인 방식이 바뀌었습니다. 내 PostNL 기기에서 복구를 사용해 한 번 다시 로그인하세요.",
+    "login_extra_step": "PostNL에서 추가 로그인 단계를 요구합니다. jouw.postnl.nl에 한 번 로그인해 해당 단계를 마친 뒤 다시 시도하세요.",
+    "too_many_attempts": "로그인 시도가 너무 많습니다. 몇 분 후 다시 시도하세요.",
+    "postnl_unavailable": "PostNL에 일시적으로 연결할 수 없습니다. 앱이 자동으로 다시 시도합니다."
   },
   "device": {
     "name": "내 PostNL"

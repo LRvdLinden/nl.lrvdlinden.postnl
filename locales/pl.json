@@ -9,7 +9,11 @@
     "too_many_redirects": "Logowanie do PostNL utknęło w pętli przekierowań. Spróbuj ponownie.",
     "invalid_response": "PostNL zwrócił nieprawidłową odpowiedź.",
     "image_too_large": "Skan poczty jest za duży.",
-    "mail_unavailable": "Moja poczta jest chwilowo niedostępna."
+    "mail_unavailable": "Moja poczta jest chwilowo niedostępna.",
+    "reauth_required": "PostNL ma nowy system logowania. Użyj opcji Napraw na urządzeniu Mój PostNL, aby jednorazowo zalogować się ponownie.",
+    "login_extra_step": "PostNL wymaga dodatkowego kroku logowania. Zaloguj się raz na jouw.postnl.nl, wykonaj ten krok i spróbuj ponownie.",
+    "too_many_attempts": "Zbyt wiele prób logowania. Odczekaj kilka minut i spróbuj ponownie.",
+    "postnl_unavailable": "PostNL jest chwilowo niedostępny. Aplikacja automatycznie spróbuje ponownie."
   },
   "device": {
     "name": "Mój PostNL"

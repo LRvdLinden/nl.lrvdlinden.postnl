@@ -9,7 +9,11 @@
     "too_many_redirects": "De PostNL-login bleef doorverwijzen. Probeer het opnieuw.",
     "invalid_response": "PostNL gaf geen geldig antwoord terug.",
     "image_too_large": "De postscan is te groot.",
-    "mail_unavailable": "Mijn Post is tijdelijk niet beschikbaar."
+    "mail_unavailable": "Mijn Post is tijdelijk niet beschikbaar.",
+    "reauth_required": "PostNL heeft een nieuw inlogsysteem. Gebruik Repareren bij het Mijn PostNL-apparaat om één keer opnieuw in te loggen.",
+    "login_extra_step": "PostNL vraagt om een extra inlogstap. Log één keer in op jouw.postnl.nl, rond die stap af en probeer het daarna opnieuw.",
+    "too_many_attempts": "Te veel inlogpogingen. Wacht een paar minuten en probeer het opnieuw.",
+    "postnl_unavailable": "PostNL is tijdelijk niet bereikbaar. De app probeert het automatisch opnieuw."
   },
   "device": {
     "name": "Mijn PostNL"

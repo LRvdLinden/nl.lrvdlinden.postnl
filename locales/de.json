@@ -9,7 +9,11 @@
     "too_many_redirects": "Die PostNL-Anmeldung hängt in einer Weiterleitungsschleife. Bitte versuche es erneut.",
     "invalid_response": "PostNL hat eine ungültige Antwort gesendet.",
     "image_too_large": "Der Postscan ist zu groß.",
-    "mail_unavailable": "Meine Post ist vorübergehend nicht verfügbar."
+    "mail_unavailable": "Meine Post ist vorübergehend nicht verfügbar.",
+    "reauth_required": "PostNL hat ein neues Anmeldesystem. Nutze „Reparieren“ beim Gerät „Mein PostNL“, um dich einmal neu anzumelden.",
+    "login_extra_step": "PostNL verlangt einen zusätzlichen Anmeldeschritt. Melde dich einmal auf jouw.postnl.nl an, schließe ihn ab und versuche es dann erneut.",
+    "too_many_attempts": "Zu viele Anmeldeversuche. Warte ein paar Minuten und versuche es erneut.",
+    "postnl_unavailable": "PostNL ist vorübergehend nicht erreichbar. Die App versucht es automatisch erneut."
   },
   "device": {
     "name": "Mein PostNL"

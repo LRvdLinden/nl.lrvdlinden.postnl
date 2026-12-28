@@ -9,7 +9,11 @@
     "too_many_redirects": "PostNL-inloggningen fastnade i en omdirigeringsslinga. Försök igen.",
     "invalid_response": "PostNL returnerade ett ogiltigt svar.",
     "image_too_large": "Postskanningen är för stor.",
-    "mail_unavailable": "Min post är tillfälligt otillgänglig."
+    "mail_unavailable": "Min post är tillfälligt otillgänglig.",
+    "reauth_required": "PostNL har ett nytt inloggningssystem. Använd Reparera på enheten Mitt PostNL för att logga in igen en gång.",
+    "login_extra_step": "PostNL kräver ett extra inloggningssteg. Logga in en gång på jouw.postnl.nl, slutför steget och försök sedan igen.",
+    "too_many_attempts": "För många inloggningsförsök. Vänta några minuter och försök igen.",
+    "postnl_unavailable": "PostNL är tillfälligt otillgängligt. Appen försöker igen automatiskt."
   },
   "device": {
     "name": "Mitt PostNL"

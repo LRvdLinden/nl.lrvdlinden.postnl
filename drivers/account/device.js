@@ -144,10 +144,13 @@ class PostNLDevice extends Homey.Device {
         }
       }
       await this.setStoreValue('loginExpiredFlowNotified', false);
+      this._lastSyncError = null;
       await this.applySnapshot(current, null);
       return current;
     } catch (error) {
-      const authExpired = error?.code === 'AUTH_REAUTH_REQUIRED' || error?.code === 'AUTH_EXPIRED' || [401, 403].includes(Number(error?.statusCode));
+      this._lastSyncError = error;
+      // A PostNL outage (5xx / HTML error page) is not an expired login.
+      const authExpired = error?.code !== 'POSTNL_UNAVAILABLE' && (error?.code === 'AUTH_REAUTH_REQUIRED' || error?.code === 'AUTH_EXPIRED' || [401, 403].includes(Number(error?.statusCode)));
       this.error('[PostNLDevice] sync_failed', JSON.stringify({ reason, ...this.api.safeErrorInfo(error), ...this.api.getAuthDiagnostics() }));
       if (authExpired) {
         const alreadyTriggered = this.getStoreValue('loginExpiredFlowNotified') === true;
@@ -162,7 +165,9 @@ class PostNLDevice extends Homey.Device {
         ...previous,
         letters: [],
         liveLetters: [],
-        updatedAt: new Date().toISOString(),
+        // "Last update" only moves after a successful sync.
+        updatedAt: previous.updatedAt || null,
+        lastErrorAt: new Date().toISOString(),
         mailApiStatus: 'temporarily_unavailable',
         mailApiError: error.message || String(error),
       };
@@ -406,7 +411,7 @@ class PostNLDevice extends Homey.Device {
     const deliveryWindow = activePackage.deliveryWindow || this.api.formatWindow(activePackage.deliveryWindowFrom, activePackage.deliveryWindowTo) || '';
     const dates = [...letters.map(item => item.deliveryDate).filter(Boolean), ...packages.map(item => item.deliveryDate).filter(Boolean)]
       .sort((a, b) => new Date(a) - new Date(b));
-    const connected = this.api.hasCredentials();
+    const connected = this.isPostNLConnected();
     await this._flowDriver().updateGlobalTokens(this, {
       mail_expected: letters.length > 0, mail_count: letters.length, mail_id: newestMail.id || '',
       mail_title: newestMail.title || '', mail_sender: newestMail.sender || '',
@@ -771,7 +776,7 @@ class PostNLDevice extends Homey.Device {
     const updated = snapshot.updatedAt
       ? new Intl.DateTimeFormat(intlLocale(this.homey), { timeZone: this.homey.clock.getTimezone(), dateStyle: 'short', timeStyle: 'short' }).format(new Date(snapshot.updatedAt))
       : '—';
-    const connected = this.api.hasCredentials();
+    const connected = this.isPostNLConnected();
     const officialPackageStatus = nextPackage
       ? String(nextPackage.statusRaw || nextPackage.latestStatusEvent || localizePackageStatus(this.homey, nextPackage.status) || nextPackage.status || '')
       : '—';
@@ -856,7 +861,8 @@ class PostNLDevice extends Homey.Device {
   isMailExpected() { return Boolean(this.getCapabilityValue('postnl_mail_expected')); }
   hasPackagesUnderway() { return Number(this.getCapabilityValue('postnl_package_count') || 0) > 0; }
   hasDeliveryWindowKnown() { return (this.snapshot.packages || []).some(parcel => !parcel.delivered && this._hasDeliveryWindow(parcel)); }
-  isPostNLConnected() { return Boolean(this.api && this.api.hasCredentials()); }
+  // Connected = signed in and the latest sync succeeded.
+  isPostNLConnected() { return Boolean(this.api && this.api.hasCredentials() && !this._lastSyncError); }
   currentPackageHasWeight() { const parcel = this._selectActivePackage(); return Boolean(parcel && String(parcel.weight || '').trim()); }
   currentPackageHasDimensions() { const parcel = this._selectActivePackage(); return Boolean(parcel && String(parcel.dimensions || '').trim()); }
   currentPackageStatusIs(expected = '') {

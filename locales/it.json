@@ -9,7 +9,11 @@
     "too_many_redirects": "L’accesso a PostNL è bloccato in un ciclo di reindirizzamenti. Riprova.",
     "invalid_response": "PostNL ha restituito una risposta non valida.",
     "image_too_large": "La scansione della posta è troppo grande.",
-    "mail_unavailable": "La mia posta è temporaneamente non disponibile."
+    "mail_unavailable": "La mia posta è temporaneamente non disponibile.",
+    "reauth_required": "PostNL ha un nuovo sistema di accesso. Usa “Ripara” sul dispositivo Il mio PostNL per accedere di nuovo una volta.",
+    "login_extra_step": "PostNL richiede un passaggio di accesso aggiuntivo. Accedi una volta su jouw.postnl.nl, completalo e poi riprova.",
+    "too_many_attempts": "Troppi tentativi di accesso. Attendi qualche minuto e riprova.",
+    "postnl_unavailable": "PostNL non è temporaneamente raggiungibile. L’app riproverà automaticamente."
   },
   "device": {
     "name": "Il mio PostNL"

@@ -9,7 +9,11 @@
     "too_many_redirects": "PostNL-påloggingen ble sittende fast i en omdirigeringssløyfe. Prøv igjen.",
     "invalid_response": "PostNL returnerte et ugyldig svar.",
     "image_too_large": "Postskanningen er for stor.",
-    "mail_unavailable": "Min post er midlertidig utilgjengelig."
+    "mail_unavailable": "Min post er midlertidig utilgjengelig.",
+    "reauth_required": "PostNL har et nytt påloggingssystem. Bruk Reparer på enheten Min PostNL for å logge på igjen én gang.",
+    "login_extra_step": "PostNL ber om et ekstra påloggingstrinn. Logg på jouw.postnl.nl én gang, fullfør trinnet og prøv igjen.",
+    "too_many_attempts": "For mange påloggingsforsøk. Vent noen minutter og prøv igjen.",
+    "postnl_unavailable": "PostNL er midlertidig utilgjengelig. Appen prøver igjen automatisk."
   },
   "device": {
     "name": "Min PostNL"

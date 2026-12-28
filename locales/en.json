@@ -9,7 +9,11 @@
     "too_many_redirects": "PostNL sign-in got stuck in a redirect loop. Please try again.",
     "invalid_response": "PostNL returned an invalid response.",
     "image_too_large": "The mail scan is too large.",
-    "mail_unavailable": "My Post is temporarily unavailable."
+    "mail_unavailable": "My Post is temporarily unavailable.",
+    "reauth_required": "PostNL has a new sign-in system. Use Repair on the My PostNL device to sign in again once.",
+    "login_extra_step": "PostNL asks for an extra sign-in step. Sign in once on jouw.postnl.nl, complete that step and then try again.",
+    "too_many_attempts": "Too many sign-in attempts. Wait a few minutes and try again.",
+    "postnl_unavailable": "PostNL is temporarily unavailable. The app will try again automatically."
   },
   "device": {
     "name": "My PostNL"

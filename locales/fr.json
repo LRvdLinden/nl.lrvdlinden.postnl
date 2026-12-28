@@ -9,7 +9,11 @@
     "too_many_redirects": "La connexion PostNL est bloquée dans une boucle de redirections. Réessayez.",
     "invalid_response": "PostNL a renvoyé une réponse non valide.",
     "image_too_large": "Le scan du courrier est trop volumineux.",
-    "mail_unavailable": "Mon courrier est temporairement indisponible."
+    "mail_unavailable": "Mon courrier est temporairement indisponible.",
+    "reauth_required": "PostNL utilise un nouveau système de connexion. Utilisez « Réparer » sur l’appareil Mon PostNL pour vous reconnecter une fois.",
+    "login_extra_step": "PostNL demande une étape de connexion supplémentaire. Connectez-vous une fois sur jouw.postnl.nl, terminez cette étape puis réessayez.",
+    "too_many_attempts": "Trop de tentatives de connexion. Patientez quelques minutes puis réessayez.",
+    "postnl_unavailable": "PostNL est temporairement indisponible. L’app réessaiera automatiquement."
   },
   "device": {
     "name": "Mon PostNL"
